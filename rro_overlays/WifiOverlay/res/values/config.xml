@@ -38,5 +38,5 @@
     <bool translatable="false" name="config_wifiSaeUpgradeEnabled">false</bool>
 
     <!-- Default access point SSID used for tethering -->
-    <string name="wifi_tether_configure_ssid_default" translatable="false">Xperia</string>
+    <string name="wifi_tether_configure_ssid_default" translatable="false">Redmi Note 3 Pro</string>
 </resources>
