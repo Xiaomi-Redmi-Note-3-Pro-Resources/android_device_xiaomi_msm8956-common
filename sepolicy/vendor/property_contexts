@@ -32,6 +32,7 @@ sys.listeners.registered          u:object_r:vendor_tee_listener_prop:s0
 # Power
 persist.enable.max.pending.buf    u:object_r:vendor_default_prop:s0
 vendor.power.low_power            u:object_r:vendor_low_power_prop:s0
+vendor.powerhal.                  u:object_r:vendor_power_prop:s0
 
 # Radio
 radio.                            u:object_r:vendor_radio_prop:s0

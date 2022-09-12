@@ -4,3 +4,15 @@ allow hal_power_default sysfs_gesture:file rw_file_perms;
 
 # Battery Saver forces the battery profile
 set_prop(hal_power_default, vendor_low_power_prop)
+
+allow hal_power_default sysfs_graphics:dir search;
+allow hal_power_default sysfs_graphics:file r_file_perms;
+
+# To do powerhint on nodes defined in powerhint.json
+allow hal_power_default sysfs_kgsl:lnk_file read;
+allow hal_power_default sysfs_kgsl:file rw_file_perms;
+allow hal_power_default device_latency:chr_file rw_file_perms;
+allow hal_power_default proc_sysctl_schedboost:file rw_file_perms;
+
+# To get/set powerhal state property
+set_prop(hal_power_default, vendor_power_prop)
