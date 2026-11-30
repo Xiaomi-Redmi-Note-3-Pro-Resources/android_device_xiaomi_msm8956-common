@@ -3,7 +3,6 @@
 /dev/block/platform/soc/7824900\.sdhci/by-name/splash             u:object_r:misc_block_device:s0
 
 # files in /vendor
-/(vendor|system/vendor)/bin/hw/android\.hardware\.health-service\.msm8956           u:object_r:hal_health_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lights-service\.msm8956           u:object_r:hal_light_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power-service-msm8956             u:object_r:hal_power_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.thermal@2\.0-service\.msm8956     u:object_r:hal_thermal_default_exec:s0
@@ -16,5 +15,4 @@
 /tombstones                    u:object_r:rootfs:s0
 
 # /mnt/vendor/persist
-/mnt/vendor/persist/battery(/.*)?         u:object_r:persist_battery_file:s0
 /mnt/vendor/persist/wlan(/.*)?            u:object_r:persist_wlan_file:s0
