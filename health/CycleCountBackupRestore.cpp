@@ -7,8 +7,8 @@
 #include "CycleCountBackupRestore.h"
 
 namespace device {
-namespace sony {
-namespace loire {
+namespace xiaomi {
+namespace msm8956 {
 namespace health {
 
 static constexpr int kBackupTrigger = 20;
@@ -100,6 +100,6 @@ void CycleCountBackupRestore::UpdateAndSave() {
 }
 
 }  // namespace health
-}  // namespace loire
-}  // namespace sony
+}  // namespace msm8956
+}  // namespace xiaomi
 }  // namespace device

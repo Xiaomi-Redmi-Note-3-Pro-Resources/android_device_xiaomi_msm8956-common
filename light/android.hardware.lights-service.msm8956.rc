@@ -23,7 +23,7 @@ on early-boot
     chown system system /sys/class/leds/lcd-backlight/brightness
     chown system system /sys/class/leds/lcd-backlight/max_brightness
 
-service vendor.light /vendor/bin/hw/android.hardware.lights-service.loire
+service vendor.light /vendor/bin/hw/android.hardware.lights-service.msm8956
     class hal
     user system
     group system

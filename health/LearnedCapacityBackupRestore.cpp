@@ -7,8 +7,8 @@
 #include "LearnedCapacityBackupRestore.h"
 
 namespace device {
-namespace sony {
-namespace loire {
+namespace xiaomi {
+namespace msm8956 {
 namespace health {
 
 static constexpr char kChgFullDesignFile[] = "sys/class/power_supply/bms/charge_full_design";
@@ -115,6 +115,6 @@ void LearnedCapacityBackupRestore::UpdateAndSave() {
 }
 
 }  // namespace health
-}  // namespace loire
-}  // namespace sony
+}  // namespace msm8956
+}  // namespace xiaomi
 }  // namespace device

@@ -5,13 +5,13 @@
  */
 
 cc_defaults {
-    name: "android.hardware.health-service.loire-defaults",
+    name: "android.hardware.health-service.msm8956-defaults",
     defaults: [
         "libhealth_aidl_impl_user",
         "libhealth_aidl_charger_defaults",
     ],
     relative_install_path: "hw",
-    vintf_fragments: ["android.hardware.health-service.loire.xml"],
+    vintf_fragments: ["android.hardware.health-service.msm8956.xml"],
     srcs: [
         "BatteryLed.cpp",
         "Health.cpp",
@@ -26,10 +26,10 @@ cc_defaults {
 }
 
 cc_binary {
-    name: "android.hardware.health-service.loire",
-    defaults: ["android.hardware.health-service.loire-defaults"],
+    name: "android.hardware.health-service.msm8956",
+    defaults: ["android.hardware.health-service.msm8956-defaults"],
     proprietary: true,
-    init_rc: ["android.hardware.health-service.loire.rc"],
+    init_rc: ["android.hardware.health-service.msm8956.rc"],
     srcs: [
         "BatteryRechargingControl.cpp",
         "BatteryInfoUpdate.cpp",
@@ -48,9 +48,9 @@ cc_binary {
     overrides: ["charger"],
 }
 cc_binary {
-    name: "android.hardware.health-service.loire_recovery",
-    defaults: ["android.hardware.health-service.loire-defaults"],
+    name: "android.hardware.health-service.msm8956_recovery",
+    defaults: ["android.hardware.health-service.msm8956-defaults"],
     recovery: true,
-    init_rc: ["android.hardware.health-service.loire_recovery.rc"],
+    init_rc: ["android.hardware.health-service.msm8956_recovery.rc"],
     overrides: ["charger.recovery"],
 }

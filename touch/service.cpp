@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-#define LOG_TAG "vendor.lineage.touch@1.0-service.loire"
+#define LOG_TAG "vendor.lineage.touch@1.0-service.msm8956"
 
 #include <android-base/logging.h>
 #include <binder/ProcessState.h>

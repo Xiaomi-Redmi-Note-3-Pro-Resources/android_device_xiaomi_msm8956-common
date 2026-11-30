@@ -4,10 +4,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-PLATFORM_PATH := device/sony/loire-common
+PLATFORM_PATH := device/xiaomi/msm8956-common
 
 # Vendor platform
-BOARD_VENDOR := sony
+BOARD_VENDOR := xiaomi
 
 # Architecture
 TARGET_ARCH := arm64
@@ -44,8 +44,8 @@ BUILD_BROKEN_ELF_PREBUILT_PRODUCT_COPY_FILES := true
 
 # Kernel properties
 TARGET_COMPILE_WITH_MSM_KERNEL := true
-TARGET_KERNEL_CONFIG := vendor/sony/loire_defconfig
-TARGET_KERNEL_SOURCE := kernel/sony/msm8956
+TARGET_KERNEL_CONFIG := vendor/msm8976-perf_defconfig
+TARGET_KERNEL_SOURCE := kernel/xiaomi/msm8956
 TARGET_KERNEL_VERSION := 4.9
 
 # Kernel configurations
@@ -67,7 +67,7 @@ BOARD_USES_ALSA_AUDIO := true
 
 # Bluetooth
 BOARD_HAVE_BLUETOOTH_BCM := true
-BOARD_CUSTOM_BT_CONFIG := $(PLATFORM_PATH)/bluetooth/vnd_loire.txt
+BOARD_CUSTOM_BT_CONFIG := $(PLATFORM_PATH)/bluetooth/vnd_msm8956.txt
 
 # Camera
 BOARD_QTI_CAMERA_32BIT_ONLY := true
@@ -178,4 +178,4 @@ BOARD_VNDK_VERSION := current
 VENDOR_SECURITY_PATCH = "2018-09-01"
 
 # Platform vendor
--include vendor/sony/loire-common/BoardConfigVendor.mk
+-include vendor/xiaomi/msm8956-common/BoardConfigVendor.mk

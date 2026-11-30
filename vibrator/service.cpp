@@ -27,7 +27,7 @@
  * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
-#define LOG_TAG "vendor.qti.hardware.vibrator.service.loire"
+#define LOG_TAG "vendor.qti.hardware.vibrator.service.msm8956"
 
 #include <android-base/logging.h>
 #include <android/binder_manager.h>

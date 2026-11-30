@@ -2,7 +2,7 @@ on boot
     # Tap to wake
     chown system system /sys/devices/virtual/input/clearpad/wakeup_gesture
 
-service vendor.power /vendor/bin/hw/android.hardware.power-service-loire
+service vendor.power /vendor/bin/hw/android.hardware.power-service-msm8956
     class hal
     user system
     group system

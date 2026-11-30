@@ -141,7 +141,7 @@ PRODUCT_PACKAGES += \
 
 # Fingerprint
 PRODUCT_PACKAGES += \
-    android.hardware.biometrics.fingerprint@2.3-service.loire
+    android.hardware.biometrics.fingerprint@2.3-service.msm8956
 
 # FSconfig
 PRODUCT_PACKAGES += \
@@ -173,8 +173,8 @@ PRODUCT_PACKAGES += \
 
 # Healthd
 PRODUCT_PACKAGES += \
-    android.hardware.health-service.loire \
-    android.hardware.health-service.loire_recovery
+    android.hardware.health-service.msm8956 \
+    android.hardware.health-service.msm8956_recovery
 
 # HIDL
 PRODUCT_PACKAGES += \
@@ -221,7 +221,7 @@ PRODUCT_PACKAGES += \
 
 # Lights
 PRODUCT_PACKAGES += \
-    android.hardware.lights-service.loire
+    android.hardware.lights-service.msm8956
 
 # Lineage Health
 PRODUCT_PACKAGES += \
@@ -275,7 +275,7 @@ PRODUCT_PACKAGES += \
 
 # Power
 PRODUCT_PACKAGES += \
-    android.hardware.power-service-loire \
+    android.hardware.power-service-msm8956 \
     vendor.qti.hardware.perf@2.2.vendor
 
 PRODUCT_COPY_FILES += \
@@ -337,11 +337,11 @@ PRODUCT_PACKAGES += \
 
 # Thermal
 PRODUCT_PACKAGES += \
-    android.hardware.thermal@2.0-service.loire
+    android.hardware.thermal@2.0-service.msm8956
 
 # Touch HAL
 PRODUCT_PACKAGES += \
-    vendor.lineage.touch@1.0-service.loire
+    vendor.lineage.touch@1.0-service.msm8956
 
 # Trust HAL
 PRODUCT_PACKAGES += \
@@ -349,11 +349,11 @@ PRODUCT_PACKAGES += \
 
 # USB
 PRODUCT_PACKAGES += \
-    android.hardware.usb@1.0-service.loire
+    android.hardware.usb@1.0-service.msm8956
 
 # Vibrator
 PRODUCT_PACKAGES += \
-    vendor.qti.hardware.vibrator.service.loire
+    vendor.qti.hardware.vibrator.service.msm8956
 
 # VNDK
 PRODUCT_PACKAGES += \
@@ -375,4 +375,4 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf
 
 # Get non-open-source specific aspects
-$(call inherit-product, vendor/sony/loire-common/loire-common-vendor.mk)
+$(call inherit-product, vendor/xiaomi/msm8956-common/msm8956-common-vendor.mk)

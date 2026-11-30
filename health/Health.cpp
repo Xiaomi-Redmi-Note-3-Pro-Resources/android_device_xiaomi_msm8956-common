@@ -3,7 +3,7 @@
  *
  * SPDX-License-Identifier: Apache-2.0
  */
-#define LOG_TAG "android.hardware.health-service.loire"
+#define LOG_TAG "android.hardware.health-service.msm8956"
 #include <android-base/logging.h>
 
 #include <android-base/file.h>
@@ -41,10 +41,10 @@ using android::hardware::health::InitHealthdConfig;
 #ifndef __ANDROID_RECOVERY__
 using aidl::android::hardware::health::charger::ChargerCallback;
 using aidl::android::hardware::health::charger::ChargerModeMain;
-using ::device::sony::loire::health::BatteryInfoUpdate;
-using ::device::sony::loire::health::BatteryRechargingControl;
-using ::device::sony::loire::health::CycleCountBackupRestore;
-using ::device::sony::loire::health::LearnedCapacityBackupRestore;
+using ::device::xiaomi::msm8956::health::BatteryInfoUpdate;
+using ::device::xiaomi::msm8956::health::BatteryRechargingControl;
+using ::device::xiaomi::msm8956::health::CycleCountBackupRestore;
+using ::device::xiaomi::msm8956::health::LearnedCapacityBackupRestore;
 
 constexpr char kCycleCountsBins[] = "/sys/class/power_supply/bms/device/cycle_counts_bins";
 
@@ -55,7 +55,7 @@ static CycleCountBackupRestore ccBackupRestoreBMS(
 static LearnedCapacityBackupRestore lcBackupRestore;
 #endif  // !__ANDROID_RECOVERY__
 
-using ::device::sony::loire::health::BatteryLed;
+using ::device::xiaomi::msm8956::health::BatteryLed;
 static BatteryLed batteryLED;
 static bool useBatteryLED = false;
 

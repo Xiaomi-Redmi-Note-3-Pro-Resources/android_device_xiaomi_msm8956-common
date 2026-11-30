@@ -26,14 +26,14 @@ on early-boot
     chmod 644 /sys/devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8950@2:qcom,fg/cycle_counts_bins
     chmod 644 /sys/devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8950@2:qcom,fg/power_supply/bms/charge_full
 
-service vendor.health-loire /vendor/bin/hw/android.hardware.health-service.loire
+service vendor.health-msm8956 /vendor/bin/hw/android.hardware.health-service.msm8956
     class hal
     user system
     group system
     capabilities WAKE_ALARM BLOCK_SUSPEND
     file /dev/kmsg w
 
-service vendor.charger /vendor/bin/hw/android.hardware.health-service.loire --charger
+service vendor.charger /vendor/bin/hw/android.hardware.health-service.msm8956 --charger
     class charger
     user system
     group system wakelock input graphics

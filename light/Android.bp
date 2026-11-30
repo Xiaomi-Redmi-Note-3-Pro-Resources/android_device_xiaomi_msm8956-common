@@ -5,10 +5,10 @@
 //
 
 cc_binary {
-    name: "android.hardware.lights-service.loire",
+    name: "android.hardware.lights-service.msm8956",
     relative_install_path: "hw",
-    init_rc: ["android.hardware.lights-service.loire.rc"],
-    vintf_fragments: ["android.hardware.lights-service.loire.xml"],
+    init_rc: ["android.hardware.lights-service.msm8956.rc"],
+    vintf_fragments: ["android.hardware.lights-service.msm8956.xml"],
     srcs: [
         "Lights.cpp",
         "main.cpp",

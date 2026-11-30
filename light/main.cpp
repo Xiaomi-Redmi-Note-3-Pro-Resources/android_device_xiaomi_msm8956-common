@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-#define LOG_TAG "android.hardware.lights-service.loire"
+#define LOG_TAG "android.hardware.lights-service.msm8956"
 
 #include "Lights.h"
 

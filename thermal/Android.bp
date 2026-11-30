@@ -1,12 +1,12 @@
 cc_binary {
-	name: "android.hardware.thermal@2.0-service.loire",
+	name: "android.hardware.thermal@2.0-service.msm8956",
 	defaults: [
 		"hidl_defaults",
 	],
 	vendor: true,
 	relative_install_path: "hw",
-	init_rc: ["android.hardware.thermal@2.0-service.loire.rc"],
-	vintf_fragments: ["android.hardware.thermal@2.0-service.loire.xml"],
+	init_rc: ["android.hardware.thermal@2.0-service.msm8956.rc"],
+	vintf_fragments: ["android.hardware.thermal@2.0-service.msm8956.xml"],
 	srcs: [
 		"service.cpp",
 		"thermal.cpp",

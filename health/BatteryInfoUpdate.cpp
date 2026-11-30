@@ -12,8 +12,8 @@ using aidl::android::hardware::health::BatteryStatus;
 using aidl::android::hardware::health::HealthInfo;
 
 namespace device {
-namespace sony {
-namespace loire {
+namespace xiaomi {
+namespace msm8956 {
 namespace health {
 
 BatteryInfoUpdate::BatteryInfoUpdate() {}
@@ -24,6 +24,6 @@ void BatteryInfoUpdate::update(HealthInfo* health_info) {
 }
 
 }  // namespace health
-}  // namespace loire
-}  // namespace sony
+}  // namespace msm8956
+}  // namespace xiaomi
 }  // namespace device

@@ -16,7 +16,7 @@
 #undef LOG_TAG
 #endif
 
-#define LOG_TAG "android.hardware.usb@1.0-service.loire"
+#define LOG_TAG "android.hardware.usb@1.0-service.msm8956"
 #define UEVENT_MSG_LEN 2048
 
 namespace android {

@@ -4,7 +4,7 @@
 -->
 <!-- Xiaomi msm8998 specific carrier overlays -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.android.carrierconfig.loire"
+    package="com.android.carrierconfig.msm8956"
     android:versionCode="1"
     android:versionName="1.0">
     <application android:hasCode="false" />

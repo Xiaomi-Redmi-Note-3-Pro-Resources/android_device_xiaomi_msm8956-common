@@ -606,7 +606,7 @@ err_t fpc_auth_end(fpc_imp_data_t __unused* data) {
 }
 
 err_t fpc_update_template(fpc_imp_data_t __unused* data) {
-    // TODO: Implement for loire
+    // TODO: Implement for msm8956
     return 1;
 }
 

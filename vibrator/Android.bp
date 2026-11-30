@@ -1,10 +1,10 @@
 cc_binary {
-    name: "vendor.qti.hardware.vibrator.service.loire",
+    name: "vendor.qti.hardware.vibrator.service.msm8956",
     vendor: true,
     relative_install_path: "hw",
-    init_rc: ["vendor.qti.hardware.vibrator.service.loire.rc"],
+    init_rc: ["vendor.qti.hardware.vibrator.service.msm8956.rc"],
     vintf_fragments: [
-        "vendor.qti.hardware.vibrator.service.loire.xml",
+        "vendor.qti.hardware.vibrator.service.msm8956.xml",
     ],
     cflags: [
         "-Wall",

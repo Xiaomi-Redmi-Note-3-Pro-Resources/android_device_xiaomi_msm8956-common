@@ -27,7 +27,7 @@
  * IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
  */
 
-#define LOG_TAG "android.hardware.power-service-loire"
+#define LOG_TAG "android.hardware.power-service-msm8956"
 
 #include "Power.h"
 

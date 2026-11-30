@@ -13,7 +13,7 @@ on early-boot
     chown system system /sys/class/leds/as3668/pattern_pwm_dim_speed_up_ms
     chown system system /sys/class/leds/as3668/pattern_run
 
-service vendor.health-loire /system/bin/hw/android.hardware.health-service.loire_recovery
+service vendor.health-msm8956 /system/bin/hw/android.hardware.health-service.msm8956_recovery
     class hal
     user system
     group system
