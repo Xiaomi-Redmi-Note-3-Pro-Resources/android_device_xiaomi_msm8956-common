@@ -40,13 +40,6 @@ on init
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
 
-    # start qseecomd early as we mount system/ vendor/ early
-    # vold needs keymaster that needs qseecomd
-    start vendor.qseecomd
-
-    # Wait qseecomd started
-    wait_for_prop vendor.sys.listeners.registered true
-
     # Create cgroup mount point for memory
     mkdir /sys/fs/cgroup/memory/bg 0750 root system
     write /sys/fs/cgroup/memory/bg/memory.swappiness 140
@@ -106,6 +99,9 @@ on late-fs
     mount_all /vendor/etc/fstab.qcom --late
 
 on post-fs
+    # keymaster (class early_hal, started at late-fs) needs qseecomd, which needs /persist
+    start vendor.qseecomd
+
     # set RLIMIT_MEMLOCK to 64MB
     setrlimit 8 67108864 67108864
 
