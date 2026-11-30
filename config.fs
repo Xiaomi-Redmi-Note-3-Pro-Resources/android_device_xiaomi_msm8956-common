@@ -16,21 +16,6 @@ value: 2907
 [AID_VENDOR_FASTRPC]
 value: 2908
 
-[AID_VENDOR_QNS]
-value: 2985
-
-[AID_VENDOR_UPDATEMISCTA]
-value: 2991
-
-[AID_VENDOR_TRIMAREA]
-value: 2993
-
-[AID_VENDOR_TAD]
-value: 2997
-
-[AID_VENDOR_TA_QMI]
-value: 2998
-
 [vendor/bin/pm-service]
 mode: 0755
 user: AID_SYSTEM

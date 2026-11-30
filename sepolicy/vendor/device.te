@@ -1,4 +1,0 @@
-# /dev/block
-type ltalabel_block_device, dev_type;
-type qnovo_block_device, dev_type;
-type tad_block_device, dev_type;

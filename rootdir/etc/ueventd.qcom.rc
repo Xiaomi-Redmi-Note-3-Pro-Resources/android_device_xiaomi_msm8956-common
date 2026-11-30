@@ -293,14 +293,9 @@ firmware_directories /vendor/firmware_mnt/image/
 # Kmsg device
 /dev/kmsg                                               0620   root       system
 
-# TA
-/dev/block/bootdevice/by-name/TA 0770  oem_2997     oem_2997
-
 #KGSL
 /sys/class/kgsl/kgsl-3d0    perfcounter              0660    root    shell
 
 # socinfo
 /sys/devices/soc0           serial_number            0000    root    root
 
-# Charger
-/sys/class/power_supply/battery  smart_charging_interruption  0660  system  system

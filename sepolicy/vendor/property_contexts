@@ -7,9 +7,6 @@ persist.camera.                   u:object_r:camera_prop:s0
 persist.enable.max.pending.buf    u:object_r:vendor_default_prop:s0
 persist.msmirqbalance.debug       u:object_r:vendor_default_prop:s0
 persist.partial.skip              u:object_r:vendor_default_prop:s0
-persist.tareset.notfirstboot      u:object_r:updatemiscta_prop:s0
 radio.                            u:object_r:vendor_radio_prop:s0
 ro.camera.                        u:object_r:camera_prop:s0
 ro.rfkilldisabled                 u:object_r:vendor_default_prop:s0
-ro.semc.                          u:object_r:exported_default_prop:s0
-semc.version.                     u:object_r:semc_version_prop:s0

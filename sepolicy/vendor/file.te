@@ -1,15 +1,5 @@
-# /data
-type ta_vendor_data_file, file_type, data_file_type;
-
 # debugfs
 type debugfs_rmt_storage, debugfs_type, fs_type;
-
-# /dev/socket
-type qns_socket, file_type;
-type tad_socket, file_type;
-
-# /mnt/qns
-type qns_file, file_type;
 
 # /persist
 type persist_battery_file, file_type;
@@ -17,5 +7,3 @@ type persist_wlan_file, file_type;
 
 # /sys
 type sysfs_mmc, sysfs_type, fs_type;
-type sysfs_qns, sysfs_type, fs_type;
-type sysfs_touch, sysfs_type, fs_type;
