@@ -1,7 +1,3 @@
-# dev block nodes
-/dev/block/platform/soc/7824900\.sdhci/by-name/FOTAKernel         u:object_r:recovery_block_device:s0
-/dev/block/platform/soc/7824900\.sdhci/by-name/splash             u:object_r:misc_block_device:s0
-
 # files in /vendor
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lights-service\.msm8956           u:object_r:hal_light_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power-service-msm8956             u:object_r:hal_power_default_exec:s0
