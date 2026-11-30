@@ -8,5 +8,4 @@ genfscon sysfs /devices/platform/soc/7824900.sdhci/mmc_host/mmc0/mmc0:0001/block
 genfscon sysfs /devices/platform/soc/7824900.sdhci/mmc_host/mmc0/mmc0:0001/block/mmcblk0/stat u:object_r:sysfs_mmc_host:s0
 genfscon sysfs /devices/platform/soc/7824900.sdhci/mmc_host/mmc0/mmc0:0001/fwrev u:object_r:sysfs_mmc_host:s0
 genfscon sysfs /devices/platform/soc/7af6000.i2c/i2c-6/6-0042                    u:object_r:sysfs_leds:s0
-genfscon sysfs /devices/platform/soc/soc:bcm43xx/rfkill/rfkill0/state            u:object_r:sysfs_bluetooth_writable:s0
 genfscon sysfs /devices/platform/soc/soc:ldo_vibrator/leds/vibrator              u:object_r:sysfs_leds:s0

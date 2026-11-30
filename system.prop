@@ -4,7 +4,6 @@ media.aac_51_output_enabled=true
 # Bluetooth
 persist.bluetooth.avrcpversion=avrcp16
 ro.bluetooth.hfp.ver=1.7
-ro.bt.bdaddr_path=/data/vendor/etc/bluetooth_bdaddr
 
 # Camera
 camera.disable_zsl_mode=true
