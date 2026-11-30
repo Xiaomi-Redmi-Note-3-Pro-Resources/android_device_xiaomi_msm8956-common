@@ -1,6 +1,3 @@
-# /dev
-type fingerprint_device, dev_type;
-
 # /dev/block
 type ltalabel_block_device, dev_type;
 type qnovo_block_device, dev_type;

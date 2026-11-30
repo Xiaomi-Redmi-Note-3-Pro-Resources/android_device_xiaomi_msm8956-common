@@ -289,9 +289,6 @@ firmware_directories /vendor/firmware_mnt/image/
 /dev/hbtp_input           0660   system     system
 /dev/hbtp_vm              0660   system     system
 
-# Fingerprint sensor device
-/dev/fpc1145              0664   system     input
-
 # FRP
 /dev/block/platform/soc/7824900.sdhci/by-name/config    0600  system      system
 

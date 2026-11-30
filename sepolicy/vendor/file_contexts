@@ -1,6 +1,3 @@
-# dev nodes
-/dev/fpc1145                                    u:object_r:fingerprint_device:s0
-
 # dev socket nodes
 /dev/socket/qnsbsd                              u:object_r:qns_socket:s0
 /dev/socket/tad                                 u:object_r:tad_socket:s0
@@ -21,7 +18,6 @@
 /(vendor|system/vendor)/bin/tad                    u:object_r:tad_exec:s0
 /(vendor|system/vendor)/bin/taimport_vendor        u:object_r:taimport_vendor_exec:s0
 /(vendor|system/vendor)/bin/updatemiscta           u:object_r:updatemiscta_exec:s0
-/(vendor|system/vendor)/bin/hw/android\.hardware\.biometrics\.fingerprint@2\.3-service\.msm8956 u:object_r:hal_fingerprint_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.health-service\.msm8956           u:object_r:hal_health_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lights-service\.msm8956           u:object_r:hal_light_default_exec:s0
 /(vendor|system/vendor)/bin/hw/android\.hardware\.power-service-msm8956             u:object_r:hal_power_default_exec:s0
