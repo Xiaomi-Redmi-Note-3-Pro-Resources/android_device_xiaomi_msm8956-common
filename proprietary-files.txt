@@ -1,4 +1,6 @@
-# All unpinned blobs below are extracted from F5122_Customized CE1_1302-5672_34.4.A.2.118_R1E
+# Unless stated otherwise by a section, blobs come from Chippa-a's
+# proprietary_vendor_sony_loire-common (lineage-20, f970f6c), which assembled
+# them from the builds named in each section header.
 
 # ADSP - from PAN_sprout - RKQ1.200928.002 (3.240)
 vendor/bin/adsprpcd|b736b00857d64e74a3b9be887215124d186f95d5
@@ -37,136 +39,6 @@ vendor/lib64/libacdbloader.so|cf69f69f856ea26adfcee9b4a60d6c72bb9e4b2b
 vendor/lib64/libacdbrtac.so|7e3c1165cc2290446eb5fe198011e652f7ac6d29
 vendor/lib64/libadiertac.so|bf301460c27cb2f78bfb7f0821c1c103da321ff8
 vendor/lib64/libaudcal.so|82e7f821044492fa42dcad1e1ace91561cc8e463
-
-# Bluetooth
-system/etc/firmware/BCM43xx.hcd:vendor/firmware/BCM4345C0.hcd
-
-# Camera - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
-vendor/lib/libchromaflash.so|4d721d170da3383bb8c6cca2c471e7c4cf0f7509
-vendor/lib/libflash_pmic.so|208ef37a2930643790528d71b4f680980765ebeb
-vendor/lib/libjpegdhw.so|95330c5752f1c46c52a6469c17ecfdcc6bc97986
-vendor/lib/libjpegdmahw.so|743566bfa283692e145aaf39d1c3a4418f12495d
-vendor/lib/libjpegehw.so|ab53e7020b80275697646b1fd9f9747da4143fad
-vendor/lib/libmmcamera2_c2d_module.so|91cf044aa5ef9d043fdab69048fc5ac771b8c264
-vendor/lib/libmmcamera2_cpp_module.so|f8ccfd409e8b5fa2e5d2d7335b965cc9bbb5b283
-vendor/lib/libmmcamera2_frame_algorithm.so|4c835eb9441858493b50ce812a3da3bb850bf358
-vendor/lib/libmmcamera2_iface_modules.so|20588d6e38f9a161d2a4d5bcbe9c73c31c89202c
-vendor/lib/libmmcamera2_imglib_modules.so|4a2e1a7ffa06a214aa4753cdc2044f8b9231fa1d
-vendor/lib/libmmcamera2_is.so|3abb34ea2ebe6548a41b269bef09e1fa201c691e
-vendor/lib/libmmcamera2_isp_modules.so|27742e03d007b904d7f1fc5ab0187932eee5c4ee
-vendor/lib/libmmcamera2_mct.so|9ccb45139af89b9c58de185ed326c3d447b0abfe
-vendor/lib/libmmcamera2_mct_shimlayer.so|efac32a0d0d07de67388ed9738d091b5abd51e0c
-vendor/lib/libmmcamera2_pp_buf_mgr.so|e134418e76a7d79acf8716f14a52a82936a86952
-vendor/lib/libmmcamera2_pproc_modules.so|e7960da53cf0627d917d9a191db34515b92ed07b
-vendor/lib/libmmcamera2_q3a_core.so|3e173bc5dff7569477abd0f358c93c7909bfcefc
-vendor/lib/libmmcamera2_sensor_modules.so|5bc9f4161fa1832ba6a00b0924db5bc07d23ddc6
-vendor/lib/libmmcamera2_stats_algorithm.so|3fca55a4226bbaf624797e2ba164ba808e97bd62
-vendor/lib/libmmcamera2_stats_lib.so|52282c186a96cbea4e7dee386473ea8a65c6581c
-vendor/lib/libmmcamera2_stats_modules.so|db9c2d4bee9d03149ff961e13cb5c7be97c022ee
-vendor/lib/libmmcamera_chromaflash_lib.so|6e46549280f6d41f7a140284f9240dccad7d14f8
-vendor/lib/libmmcamera_dbg.so|d2c53db3aef408a61188cc6254808fc19d0afbdf
-vendor/lib/libmmcamera_dummyalgo.so|2d5fd6a26fd19906a252ef914c9fcd1e688c50a4
-vendor/lib/libmmcamera_eebinparse.so|ec926b328e608917dea5ac92dc66e0e7c030c887
-vendor/lib/libmmcamera_eeprom_util.so|a045f65d168c14303b100971e5d99df4a32633c1
-vendor/lib/libmmcamera_eztune_module.so|7ca66b783276419ef23e90c599d1e712473133fb
-vendor/lib/libmmcamera_facedetection_lib.so|e74b2a060a346da8df853f9f17004984fb5f9b6c
-vendor/lib/libmmcamera_faceproc.so|ac9c20af20272a35eb4eef227187572adbab81f7
-vendor/lib/libmmcamera_faceproc2.so|e291451cf99fc2279bc6d65992db6ed26792f0e4
-vendor/lib/libmmcamera_hdr_gb_lib.so|9e8d948caaf7568355ee99a0a1ff316b9bea2f6a
-vendor/lib/libmmcamera_imglib.so|aa2481d308aa863d199c8063a29380b61e1a4d0d
-vendor/lib/libmmcamera_imglib_faceproc_adspstub.so|21bd5264a01b3cc59ecb9dd20f8bb17cb233996b
-vendor/lib/libmmcamera_imglib_faceproc_adspstub2.so|c3a9f49d6be2e82f7f083d47af7cedd6816890e5
-vendor/lib/libmmcamera_optizoom_lib.so|2eccc9f049d6b2aecdc723656640101fe59fb00c
-vendor/lib/libmmcamera_paaf_lib.so|1d0f4523c3c1bd608cf96c4c8b1795ce74ae7f89
-vendor/lib/libmmcamera_pdaf.so|b00b5bca7388932faf204682964fc393f53725a8
-vendor/lib/libmmcamera_pdafcamif.so|c60e2408bc5687ea2e317c87a7a0f06b52ffed60
-vendor/lib/libmmcamera_ppbase_module.so|27432ae30ae2b2b6e1981a2a7ffec90e24b4fb85
-vendor/lib/libmmcamera_quadracfa.so|553c13a79ea2648c383b380171edff58111ca995
-vendor/lib/libmmcamera_stillmore_lib.so|65e86f87b100b34f4bd9baa59952178c2390ff1d
-vendor/lib/libmmcamera_sw2d_lib.so|7ed56ba5aa4c439a03b6d993a0590fa53a793774
-vendor/lib/libmmcamera_thread_services.so|e18d331d5bce6571e58e86017170449833be2553
-vendor/lib/libmmcamera_tintless_algo.so|3567237d084112409a776fd39e01db4b64a25587
-vendor/lib/libmmcamera_tintless_bg_pca_algo.so|ca0ccb66cc0a591721456781f583b6db2fdd5a8e
-vendor/lib/libmmcamera_trueportrait_lib.so|0ef73eb9a344072bd9b95e031405e47005e88bec
-vendor/lib/libmmcamera_tuning.so|dff392dc6dbd30a63f6dc199064c517a5dcd5f13
-vendor/lib/libmmcamera_tuning_lookup.so|9005affa9e7a564ce49fb1fdb45127d3a5902b19
-vendor/lib/libmmjpeg.so|4e79d293c07098997c1bba7642d8e2a80d47dc00
-vendor/lib/libmmqjpeg_codec.so|5c5568bbf5210d17e106fbbc7e8d2210eb84bd7d
-vendor/lib/libmmqjpegdma.so|0d2fa6b22a936f096c8fad93d06a59bb182ecacf
-vendor/lib/liboptizoom.so|3cd70d947e18367ff284a1aedb3f575f5331d318
-vendor/lib/libqomx_jpegdec.so|7cae3f6bb1c2bc0f28613c5cb4c186f855630a8d
-vendor/lib/libqomx_jpegenc_pipe.so|34a042624ed4fd6178150bc8086a6144ac5b97e9
-vendor/lib/libqomx_jpegenc.so|7c54bb3d0fdd1a47dce5e49b3cec0ab8a66b6185
-vendor/lib/libremosaic_daemon.so|9ec752057b7dac1560c001bd08d1f44461555b1b
-vendor/lib/libseemore.so|65a9910a9c3cd1e6e61818df5b03cde89a1213e1
-vendor/lib64/libmmcamera_dbg.so|69fcae40ffe783e0dafdcbfd74bdbb1fbb895424
-vendor/lib64/libmmcamera_faceproc.so|cbe8a0f4cee065f96652b143f22baf9d047998da
-vendor/lib64/libmmcamera_faceproc2.so|298e897e4c4bca4237e516b38bb65b1b815b16f5
-
-# Camera actuators - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
-vendor/lib/libactuator_bu64747BS4.so|3b05bb9d46dc09f8f9db1d88d0d4fec26ae9a46a
-
-# Camera chromatix - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
-odm/lib/libchromatix_imx300_common.so|2baad2691179c3cd18e9e017f3677ecb74223b9c
-odm/lib/libchromatix_imx300_cpp_liveshot.so|e7c3cf7744b57a6e59c83d9426d23d6aaab7f7d6
-odm/lib/libchromatix_imx300_cpp_preview.so|483f378f61b6929287941adfb38bd40e5fada5e8
-odm/lib/libchromatix_imx300_cpp_snapshot.so|c021bef787e1536bf2e916b42b0a3080d528970b
-odm/lib/libchromatix_imx300_cpp_video.so|cf041404f8988e9e5e637c9bcd46baaf3c1fa778
-odm/lib/libchromatix_imx300_default_preview_bu64747.so|708fa436feea1d41c765eea2b3044aafc98e2475
-odm/lib/libchromatix_imx300_default_video_bu64747.so|c6e528d6100ba13f5cfcdf62973df8938d0fbc4e
-odm/lib/libchromatix_imx300_postproc.so|d9c500fa964b138b354cf38203236338bbfac09c
-odm/lib/libchromatix_imx300_preview.so|d6db59cd871630944f2d687a12c090221b3c1a67
-odm/lib/libchromatix_imx300_snapshot.so|caaa4825d41e5a01716b420e76c63775fc1e0465
-
-# Camera ISP - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
-vendor/lib/libmmcamera_isp_abcc44.so|a8f2d25c4e89a4f202344304a21c3830d1f12b25
-vendor/lib/libmmcamera_isp_abf40.so|1e16aae7d1708a8190adc5dca076bf2bb93dc8cf
-vendor/lib/libmmcamera_isp_bcc40.so|01a3ecc0b63d0325996c89047069497e0c35dd0e
-vendor/lib/libmmcamera_isp_be_stats44.so|82f369d6c4e7ee2f53f4df60904029412d149dc8
-vendor/lib/libmmcamera_isp_bf_stats47.so|386ea927d32ce587fd394e9b037f3547ef1ea6f8
-vendor/lib/libmmcamera_isp_bg_stats44.so|0aa187f9c5270d8ed34f513c69e5728abd0579df
-vendor/lib/libmmcamera_isp_bhist_stats44.so|60e3465e9f02dcdbb79b3d1a29ce8a03894ba994
-vendor/lib/libmmcamera_isp_bpc40.so|43357016493d6f42c33dc25fa174d5477ebbefe6
-vendor/lib/libmmcamera_isp_chroma_enhan40.so|bae7921a8095dd17f5eede0b5cc7fea71b270fcd
-vendor/lib/libmmcamera_isp_chroma_suppress40.so|2a6c1dddd446d2ab9e9029db45a1c0d3204eb7c0
-vendor/lib/libmmcamera_isp_clamp_encoder40.so|9af5fa72abc05b8a9ef4c1a3af7a1ba218474ba8
-vendor/lib/libmmcamera_isp_clamp_video40.so|0b610ac91f3a26592fccc84a7d2fc883eef4a620
-vendor/lib/libmmcamera_isp_clamp_viewfinder40.so|f9a708e3327aa22db8c1f870349c7e15c3ae6ba6
-vendor/lib/libmmcamera_isp_color_correct40.so|e4654b9d732bb9cbafdf1317ce17a53af25cc934
-vendor/lib/libmmcamera_isp_color_xform_encoder40.so|f71a89e89637aa63462051727ba2f44ab8424052
-vendor/lib/libmmcamera_isp_color_xform_viewfinder40.so|3f6a5d2df0885c415d5cafec6aa927631211d7c5
-vendor/lib/libmmcamera_isp_cs_stats44.so|0a49611ff384e3d7a821b6d1fad9144ccccb3466
-vendor/lib/libmmcamera_isp_demosaic40.so|5b0af74d5fc8bdf781715f57ec278ae6c619da7e
-vendor/lib/libmmcamera_isp_demux40.so|d714bb11bc814390bcf70b9926895ede46525b3a
-vendor/lib/libmmcamera_isp_fovcrop_encoder40.so|35a63b5d356a0792548fadbbd9a806d71a343e1a
-vendor/lib/libmmcamera_isp_fovcrop_viewfinder40.so|501e25c16c564e0185ecdc6a830a1373f532da93
-vendor/lib/libmmcamera_isp_gamma40.so|19e77deb6d8d760f179950494e44090162c29330
-vendor/lib/libmmcamera_isp_ihist_stats44.so|e2449d46a5c9484c3e0d8934000261b8ed664fae
-vendor/lib/libmmcamera_isp_linearization40.so|ef15097ea718dde094e3a1ec05664f14a66b6d45
-vendor/lib/libmmcamera_isp_ltm44.so|9c03afacf637cc94c039d5e4c1cd90fa813f9d69
-vendor/lib/libmmcamera_isp_luma_adaptation40.so|ecf97da3d69ce7dc9de5614a205505ef6dc7d807
-vendor/lib/libmmcamera_isp_mce40.so|b011d8146ee05408117e93fb0fdeec323944d11a
-vendor/lib/libmmcamera_isp_mesh_rolloff40.so|be941df11c3e937833cd1a13066a152c100d00d4
-vendor/lib/libmmcamera_isp_rs_stats44.so|6b99d39310ad1f68eec5ff80a0e436c11be3a4d2
-vendor/lib/libmmcamera_isp_scaler_encoder44.so|d8a0480a20afea61f74c5d0a944ffa2405288817
-vendor/lib/libmmcamera_isp_scaler_viewfinder44.so|0c8808e6532cc5182835a8f3eb55541786d7a3c6
-vendor/lib/libmmcamera_isp_sce40.so|75620c01092c678ac57bc6b5dcdb860b7ea04b6b
-vendor/lib/libmmcamera_isp_sub_module.so|476501a652eb0a271880a94638b220d90e80ff37
-vendor/lib/libmmcamera_isp_template.so|a44e41b0ff5eeac0019647862ff720790c8deba4
-vendor/lib/libmmcamera_isp_wb40.so|da6295c22ce1a66977a2744613c425639396a70b
-
-# Camera firmware - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
-vendor/firmware/cpp_firmware_v1_5_1.fw|f3f622ab29a560b170d0f2c6ddec14b933f2d476
-
-# Camera sensors - from SW_BINARIES_FOR_XPERIA_ANDROID_9.0_2.3.2_V9_LOIRE
-odm/lib/libmmcamera_imx300.so|76331636b229829b56e5a60eee480a867f61490f
-
-# CMN firmware
-system/etc/firmware/cmnlib.b00:vendor/firmware/cmnlib.b00
-system/etc/firmware/cmnlib.b01:vendor/firmware/cmnlib.b01
-system/etc/firmware/cmnlib.b02:vendor/firmware/cmnlib.b02
-system/etc/firmware/cmnlib.b03:vendor/firmware/cmnlib.b03
-system/etc/firmware/cmnlib.mdt:vendor/firmware/cmnlib.mdt
 
 # CNE - from FP3 - REL-6.A.020.0-gms-88126537-user
 -vendor/app/CneApp/CneApp.apk|551d0e3251eeda3af8dfa8bb55cd83b858365db8
@@ -267,25 +139,6 @@ vendor/bin/dpmQmiMgr|61a421804559b0e461439c19088acc01b871982a
 vendor/etc/init/dpmQmiMgr.rc|1538743661a5c48c15cd105beaad20f72953885a
 vendor/lib64/com.qualcomm.qti.dpm.api@1.0.so|d9f1aa7f93b928f42499d613d20ccbc60f279097
 vendor/lib64/libdpmqmihal.so|41eb89e66ba065c43a5eb79cd3c72cef0ee167aa
-
-# DRM - from FP3 - REL-6.A.018.0-gms-1f4b2a90-user
-vendor/bin/qseecomd|5b40595c23a54d13fb611311a4ab9b22a9428e86
-vendor/lib64/libdrmtime.so|ca5000d5e7f7c16f197fc669f7a5170023d2e4c9
-vendor/lib64/libGPreqcancel.so|b9efbc8623981e1249ad0a0f8964b2b655d2b334
-vendor/lib64/libGPreqcancel_svc.so|d539a9c7368973264e71700824b21ce8e5339441
-vendor/lib64/libqisl.so|c79719eebc094c2af9561e8df2c158638b111b70
-vendor/lib64/libQSEEComAPI.so|c94db2c194c9edebe5e6c40d63bec1589432d62e
-vendor/lib64/librpmb.so|4ae66b5b5d27b0302bb1d0a5f2396958ed8209c9
-vendor/lib64/libsecureui.so|1cb5b3e219c31b6fe5e7ba5b27d434e045e085ed
-vendor/lib64/libsecureui_svcsock.so|ba9f7aa7605e54110afea5d9921381f6e6d71a19
-vendor/lib64/libssd.so|5b9ac8a457118b1e1b80f87fdc0e78d916ee099a
-vendor/lib64/libStDrvInt.so|1161fc5b029125b2ac87a27e88555c14725f182f
-
-# DRM (LibFs)
-vendor/lib64/libdrmfs.so
-
-# Gatekeeper - from FP3 - REL-6.A.018.0-gms-1f4b2a90-user
-vendor/lib64/hw/gatekeeper.msm8952.so|d760257a98254b9e87ae258e267b1a45a0ed7ecb
 
 # GNSS - from FP3 - REL-6.A.018.0-gms-1f4b2a90-user
 vendor/bin/loc_launcher|923d85bd727fb809b43fa86adbf739dd2b55285c
@@ -426,9 +279,6 @@ vendor/lib64/vendor.qti.imsrtpservice@3.0.so|460e589128fce0b0e83bb3c75aa32f7e1a9
 # IRQ balance - from FP3 - REL-6.A.018.0-gms-1f4b2a90-user
 vendor/bin/msm_irqbalance|b075c2f4092c175950a2c26d19bf2013e2efd6d5
 
-# Keystore - from FP3 - REL-6.A.018.0-gms-1f4b2a90-user
-vendor/lib64/hw/keystore.msm8952.so|83a48633d4530c45e36cfb9cd7f3d63a8a5bc122
-
 # Media - from FP3 - REL-8901.4.A.0019.1-gms-edfd6a4e-user
 vendor/lib/libAlacSwDec.so|be3d6e539f748742d3d28437bbcb498c1750f102
 vendor/lib/libApeSwDec.so|e25491a04de205238a53ec1727bdbd08c7875cf4
@@ -460,25 +310,6 @@ vendor/lib64/libOmxQcelp13Dec.so|ed18fa656acca276ad53f0cf79e193524377938c
 vendor/lib64/libOmxVpp.so|e999fe7835e8e4786095493539c439a554ca6bdc
 vendor/lib64/libOmxWmaDec.so|36eaa580575d346714ef68e4a8dad51420e71b60
 vendor/lib64/libvpplibrary.so|89b49c112864bf0d33c07c78fb7750d4bd7eb663
-
-# Media firmware
-system/etc/firmware/venus.b00:vendor/firmware/venus.b00
-system/etc/firmware/venus.b01:vendor/firmware/venus.b01
-system/etc/firmware/venus.b02:vendor/firmware/venus.b02
-system/etc/firmware/venus.b03:vendor/firmware/venus.b03
-system/etc/firmware/venus.b04:vendor/firmware/venus.b04
-system/etc/firmware/venus.mbn:vendor/firmware/venus.mbn
-system/etc/firmware/venus.mdt:vendor/firmware/venus.mdt
-system/etc/firmware/venus-v1.b00:vendor/firmware/venus-v1.b00
-system/etc/firmware/venus-v1.b01:vendor/firmware/venus-v1.b01
-system/etc/firmware/venus-v1.b02:vendor/firmware/venus-v1.b02
-system/etc/firmware/venus-v1.b03:vendor/firmware/venus-v1.b03
-system/etc/firmware/venus-v1.b04:vendor/firmware/venus-v1.b04
-system/etc/firmware/venus-v1.mbn:vendor/firmware/venus-v1.mbn
-system/etc/firmware/venus-v1.mdt:vendor/firmware/venus-v1.mdt
-
-# NFC
-system/lib64/hw/libpn547_fw.so:vendor/lib/libpn547_fw.so
 
 # Perf - from PAN_sprout - RKQ1.200928.002 (3.240)
 vendor/bin/hw/vendor.qti.hardware.perf@2.2-service|6b8f077dc724a202f3fc91c0255f88ad45cbdb62
@@ -530,10 +361,6 @@ vendor/lib64/libqmi_common_so.so|4a162382e0d611dacbb803371e78eb56786078b9
 vendor/lib64/libqmi_csi.so|6d22ed6353c791ea1804c195b92b02dc28a679c3
 vendor/lib64/libqmi_encdec.so|8a365cf7472c187c02fa0649e09fee529ded7563
 vendor/lib64/libqmiservices.so|2e259463cbeb329caec303b642ab4068c8d10be5
-
-# QMI (Modem Log) - from akatsuki - 52.1.A.3.137
-vendor/bin/mlog_qmi_service|bc7166b482ef99a23a58f51d2fa4c8b8f48f7c5c
-vendor/etc/init/mlog_qmi_service.rc|891d046c6170a9b6d6fba25ab7693049b2ad4e81
 
 # RIL - from FP3 - REL-6.A.020.0-gms-88126537-user
 -system_ext/app/datastatusnotification/datastatusnotification.apk|abe3343065ffcfe3c315258831d073c6086139ae
@@ -621,53 +448,6 @@ vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql|4701219a79190
 vendor/radio/qcril_database/upgrade/10_version_update_ecc_table.sql|1ca05b047116cbc776f71d3bdba4952b18b04229
 vendor/radio/qcril_database/qcril.db|f51df17ac3bf25a225e3ba15c830b1d0d2bf4e85
 
-# Security firmware
-system/etc/firmware/fidocrypto.b00:vendor/firmware/fidocrypto.b00
-system/etc/firmware/fidocrypto.b01:vendor/firmware/fidocrypto.b01
-system/etc/firmware/fidocrypto.b02:vendor/firmware/fidocrypto.b02
-system/etc/firmware/fidocrypto.b03:vendor/firmware/fidocrypto.b03
-system/etc/firmware/fidocrypto.mdt:vendor/firmware/fidocrypto.mdt
-system/etc/firmware/tzattest.b00:vendor/firmware/tzattest.b00
-system/etc/firmware/tzattest.b01:vendor/firmware/tzattest.b01
-system/etc/firmware/tzattest.b02:vendor/firmware/tzattest.b02
-system/etc/firmware/tzattest.b03:vendor/firmware/tzattest.b03
-system/etc/firmware/tzattest.mdt:vendor/firmware/tzattest.mdt
-system/etc/firmware/tzfingerprint.b00:vendor/firmware/tzfingerprint.b00
-system/etc/firmware/tzfingerprint.b01:vendor/firmware/tzfingerprint.b01
-system/etc/firmware/tzfingerprint.b02:vendor/firmware/tzfingerprint.b02
-system/etc/firmware/tzfingerprint.b03:vendor/firmware/tzfingerprint.b03
-system/etc/firmware/tzfingerprint.mdt:vendor/firmware/tzfingerprint.mdt
-system/etc/firmware/tzhdcp.b00:vendor/firmware/tzhdcp.b00
-system/etc/firmware/tzhdcp.b01:vendor/firmware/tzhdcp.b01
-system/etc/firmware/tzhdcp.b02:vendor/firmware/tzhdcp.b02
-system/etc/firmware/tzhdcp.b03:vendor/firmware/tzhdcp.b03
-system/etc/firmware/tzhdcp.mdt:vendor/firmware/tzhdcp.mdt
-system/etc/firmware/tzlibasb.b00:vendor/firmware/tzlibasb.b00
-system/etc/firmware/tzlibasb.b01:vendor/firmware/tzlibasb.b01
-system/etc/firmware/tzlibasb.b02:vendor/firmware/tzlibasb.b02
-system/etc/firmware/tzlibasb.b03:vendor/firmware/tzlibasb.b03
-system/etc/firmware/tzlibasb.mdt:vendor/firmware/tzlibasb.mdt
-system/etc/firmware/tzsuntory.b00:vendor/firmware/tzsuntory.b00
-system/etc/firmware/tzsuntory.b01:vendor/firmware/tzsuntory.b01
-system/etc/firmware/tzsuntory.b02:vendor/firmware/tzsuntory.b02
-system/etc/firmware/tzsuntory.b03:vendor/firmware/tzsuntory.b03
-system/etc/firmware/tzsuntory.mdt:vendor/firmware/tzsuntory.mdt
-system/etc/firmware/tztpm.b00:vendor/firmware/tztpm.b00
-system/etc/firmware/tztpm.b01:vendor/firmware/tztpm.b01
-system/etc/firmware/tztpm.b02:vendor/firmware/tztpm.b02
-system/etc/firmware/tztpm.b03:vendor/firmware/tztpm.b03
-system/etc/firmware/tztpm.mdt:vendor/firmware/tztpm.mdt
-system/etc/firmware/tzwidevine.b00:vendor/firmware/tzwidevine.b00
-system/etc/firmware/tzwidevine.b01:vendor/firmware/tzwidevine.b01
-system/etc/firmware/tzwidevine.b02:vendor/firmware/tzwidevine.b02
-system/etc/firmware/tzwidevine.b03:vendor/firmware/tzwidevine.b03
-system/etc/firmware/tzwidevine.mdt:vendor/firmware/tzwidevine.mdt
-system/etc/firmware/tzwvcpybuf.b00:vendor/firmware/tzwvcpybuf.b00
-system/etc/firmware/tzwvcpybuf.b01:vendor/firmware/tzwvcpybuf.b01
-system/etc/firmware/tzwvcpybuf.b02:vendor/firmware/tzwvcpybuf.b02
-system/etc/firmware/tzwvcpybuf.b03:vendor/firmware/tzwvcpybuf.b03
-system/etc/firmware/tzwvcpybuf.mdt:vendor/firmware/tzwvcpybuf.mdt
-
 # Sensors - from PAN_sprout - RKQ1.200928.002 (3.240)
 vendor/bin/sensors.qti|b54dac6ef080b17858bbdfaa399163606e37d793
 vendor/etc/sensors/hals.conf|bf3677cbfa5ce5735662e8c259cb027969f65c87
@@ -679,23 +459,6 @@ vendor/lib64/libsensor1.so|f648b722cb742bc245e774581b95833a79ffaa1a
 # Sensors (SSC) - from FP3 - REL-6.A.020.0-gms-88126537-user
 vendor/lib/sensors.ssc.so|30d8799c92db27699c90e12243447d7d999fbc85
 vendor/lib64/sensors.ssc.so|aeab604388f7e41e2da7dad76bf22bcf47a632db
-
-# TA - from akatsuki - 52.1.A.3.137
-vendor/bin/hw/vendor.somc.hardware.miscta@1.0-service|c84f3140577daf0119b7782662540785a9b54dde
-vendor/bin/sct_service|d1a60b71a8cd8f3a7763514e782e54541ef25e38
-vendor/bin/ta_qmi_service|7473b1a3787095d6a2bc5022393e0f61736cbc46
-vendor/bin/tad|0fe3daaa4a4dace32944ebb8daf52fdffdcfac8a|
-vendor/bin/taimport_vendor|881193db8c2136852279f9f4d7cbb8bbfe7b4cbd
-vendor/bin/updatemiscta|39877d02fd724bce3fa0f96085a5209adda39b37
-vendor/etc/init/init.taqmi.rc|62d481175010ee5f3eb8ac628161549eb7a20beb
-vendor/etc/init/sct_service.rc|5a078b50547642e236b2f02a0345aaeb34a2c96a
-vendor/etc/init/taimport_vendor.rc|4ca82761c0edea2328135431c2f0007f80ef6b2b
-vendor/etc/init/updatemiscta.rc|24a327e625517c073349545f831bf0e995232acf
-vendor/etc/init/vendor.somc.hardware.miscta@1.0-service.rc|666428a82ff6c43b3a765825c160ed32106080b8
-vendor/lib64/libMiscTaWrapper.so|53069a945c728f47fc59c16ebd7cb404f3cb4436
-vendor/lib64/libmiscta.so|36eda58c500316fb0cda0d0e9b114fdc061406ab
-vendor/lib64/libta.so|c1cd2048f7729f11daf7e8978680a659ea2ba767
-vendor/lib64/vendor.somc.hardware.miscta@1.0.so|4ebf19d447872c7af28bed0aff965187d634f8cb
 
 # Thermal - from FP3 - REL-8901.4.A.0019.1-gms-edfd6a4e-user
 vendor/bin/thermal-engine|7e4bd3bfdf72b669f17cd9befa7f286ebf871c38
@@ -709,18 +472,3 @@ vendor/etc/thermal-engine.conf|c6c9312b7c7b52926cf7d0fc9bff933d90967100
 vendor/bin/time_daemon|58de210cc26a113e9b7d4928ecd16709bb68bbd8
 vendor/etc/init/init.time_daemon.rc|b253ca2a498757e14e1d7a051bf504ae09218f51
 vendor/lib64/libtime_genoff.so|3c2f96d4e75b29add42046e4d1ca3205e2447eeb
-
-# Trusted User Interface - from FP3 - REL-6.A.018.0-gms-1f4b2a90-user
-vendor/bin/hw/vendor.qti.hardware.tui_comm@1.0-service-qti|15378114c18fd1b1c8f9671f656396285ad1de48
-vendor/etc/init/vendor.qti.hardware.tui_comm@1.0-service-qti.rc|2cfc563d7e1579374f001c94588fae7835a12ffc
-vendor/lib64/vendor.qti.hardware.tui_comm@1.0.so|f6b0e0e951394b609f0cb5c19e83a37447d9d292
-
-# Widevine - from walley - RP1A.200720.009
-vendor/bin/hw/android.hardware.drm@1.3-service.widevine|5e64027d1fbdd74c971cbf1481578673798520d5
-vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc|c35e1a6f9a6faff19064a81e07c4be82ceaf4bb5
--vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml|ebebcf8f367641480cf7d512fc06e6ab777527be
-vendor/lib/libwvhidl.so|f3af14a511e98ade5758088b3fba574c8ca6c5a4
-
-# WiFi
-system/etc/firmware/wlan/bcmdhd/fw_bcmdhd.bin:vendor/firmware/wlan/bcmdhd/fw_bcmdhd.bin
-system/etc/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin:vendor/firmware/wlan/bcmdhd/fw_bcmdhd_apsta.bin
