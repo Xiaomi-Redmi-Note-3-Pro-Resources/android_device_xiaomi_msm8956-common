@@ -21,6 +21,15 @@ if [ ! -f "${HELPER}" ]; then
 fi
 source "${HELPER}"
 
+function blob_fixup() {
+    case "${1}" in
+        vendor/lib64/lib_fpc_tac_shared.so)
+            # the 4.9 kernel has no /sys/devices/soc.0; same length, padding kept
+            sed -i 's|/sys/devices/soc\.0\x00\x00\x00\x00|/sys/devices/platform\x00|g' "${2}"
+            ;;
+    esac
+}
+
 # Default to sanitizing the vendor folder before extraction
 CLEAN_VENDOR=true
 
