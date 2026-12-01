@@ -174,6 +174,7 @@ PRODUCT_PACKAGES += \
 # Init
 PRODUCT_PACKAGES += \
     fstab.qcom \
+    init.qcom.bdaddr.sh \
     init.qcom.power.rc \
     init.qcom.rc \
     init.qcom.sensors.sh \

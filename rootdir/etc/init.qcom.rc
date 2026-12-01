@@ -144,6 +144,10 @@ on post-fs-data
     mkdir /data/vendor/bluetooth 0770 bluetooth bluetooth
     mkdir /data/vendor/ramdump/bluetooth 0770 bluetooth bluetooth
 
+    # Bluetooth address, read by the HAL from ro.bt.bdaddr_path
+    mkdir /data/vendor/etc 0755 root root
+    start vendor.bdaddr
+
     # Create the directories used by the Wireless subsystem
     mkdir /data/vendor/wifi 0770 wifi wifi
     mkdir /data/vendor/wifi/wpa 0770 wifi wifi
@@ -433,6 +437,19 @@ service vendor.wlan-module /vendor/bin/modprobe -d /vendor/lib/modules wlan
 # set by wcnss_service once the driver's settings file exists
 on property:vendor.wlan.driver.config=*
     start vendor.wlan-module
+
+service vendor.bdaddr /vendor/bin/init.qcom.bdaddr.sh
+    user root
+    seclabel u:r:vendor_shell:s0
+    oneshot
+    disabled
+
+# libbt-vendor waits for this before it opens the chip
+on property:vendor.bluetooth.hciattach=true
+    setprop vendor.bluetooth.status on
+
+on property:vendor.bluetooth.hciattach=false
+    setprop vendor.bluetooth.status off
 
 service vendor-sensor-sh /vendor/bin/init.qcom.sensors.sh
     class core
