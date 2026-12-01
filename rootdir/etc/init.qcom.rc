@@ -465,12 +465,10 @@ service vendor.sensors.qti /vendor/bin/sensors.qti
 
 on property:persist.vendor.radio.multisim.config=dsds
     setprop persist.radio.multisim.config dsds
-    setprop ro.telephony.default_network "9,1"
     enable vendor.qcrild
     enable vendor.qcrild2
 
 on property:persist.vendor.radio.multisim.config=ss
-    setprop ro.telephony.default_network 9
     enable vendor.qcrild
 
 on property:persist.vendor.data.mode=concurrent
