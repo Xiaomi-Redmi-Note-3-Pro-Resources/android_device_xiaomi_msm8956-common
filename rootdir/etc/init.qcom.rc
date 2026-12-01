@@ -317,6 +317,7 @@ on boot
     mkdir /mnt/vendor/persist/secnvm 0770 system system
     mkdir /mnt/vendor/persist/time 0770 system system
     mkdir /mnt/vendor/persist/vpp 0770 media media
+    chown system system /mnt/vendor/persist/WCNSS_qcom_wlan_nv.bin
 
     # Wifi firmware reload path
     chown wifi wifi /sys/module/wlan/parameters/fwpath
@@ -415,6 +416,23 @@ service vendor.qseecomd /vendor/bin/qseecomd
     class core
     user root
     group root
+
+# Boots the Wi-Fi and Bluetooth chip and prepares the Wi-Fi driver's settings
+service vendor.wcnss-service /vendor/bin/wcnss_service
+    class main
+    user system
+    group system wifi radio
+    oneshot
+
+service vendor.wlan-module /vendor/bin/modprobe -d /vendor/lib/modules wlan
+    user root
+    seclabel u:r:vendor_modprobe:s0
+    oneshot
+    disabled
+
+# set by wcnss_service once the driver's settings file exists
+on property:vendor.wlan.driver.config=*
+    start vendor.wlan-module
 
 service vendor-sensor-sh /vendor/bin/init.qcom.sensors.sh
     class core
