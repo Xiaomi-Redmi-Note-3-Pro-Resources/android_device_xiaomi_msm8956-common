@@ -152,6 +152,8 @@ WIFI_DRIVER_FW_PATH_AP := "ap"
 WIFI_DRIVER_FW_PATH_STA := "sta"
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WPA_SUPPLICANT_VERSION      := VER_0_8_X
+# wcnss_service installs to /vendor/bin only with this set
+PRODUCT_VENDOR_MOVE_ENABLED := true
 
 # SELinux
 include device/qcom/sepolicy-legacy-um/SEPolicy.mk
