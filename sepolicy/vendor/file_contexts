@@ -15,6 +15,8 @@
 
 # /data
 /data/fpc(/.*)?               u:object_r:fpc_data_file:s0
+# camera: socket between the HAL and mm-qcamera-daemon, face album
+/data/vendor/qcam(/.*)?       u:object_r:vendor_camera_data_file:s0
 
 # /mnt/vendor/persist
 /mnt/vendor/persist/wlan(/.*)?            u:object_r:persist_wlan_file:s0

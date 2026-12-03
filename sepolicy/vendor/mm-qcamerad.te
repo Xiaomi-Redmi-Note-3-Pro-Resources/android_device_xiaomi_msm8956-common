@@ -1,0 +1,5 @@
+# the face album the daemon keeps beside its socket
+allow mm-qcamerad vendor_camera_data_file:file create_file_perms;
+
+# the "name" of the camera's video node on msm8956 is labelled with the JPEG engine
+allow mm-qcamerad sysfs_jpeg:file r_file_perms;
