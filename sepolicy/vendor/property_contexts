@@ -14,3 +14,4 @@ ro.rfkilldisabled                 u:object_r:vendor_default_prop:s0
 sys.keymaster.loaded              u:object_r:vendor_tee_listener_prop:s0
 sys.listeners.registered          u:object_r:vendor_tee_listener_prop:s0
 vendor.bluetooth.status            u:object_r:vendor_bluetooth_prop:s0
+vendor.wlan.driver.config         u:object_r:vendor_wlan_driver_prop:s0
