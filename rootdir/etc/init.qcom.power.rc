@@ -30,9 +30,6 @@ on boot
     write /proc/sys/kernel/sched_boost 1
 
 on property:init.svc.vendor.charger=running
-    # Disable thermal
-    write /sys/module/msm_thermal/core_control/enabled 0
-
     # Bring up all cores online
     write /sys/devices/system/cpu/cpu1/online 1
     write /sys/devices/system/cpu/cpu2/online 1
@@ -55,9 +52,6 @@ on property:init.svc.vendor.charger=running
     write /sys/devices/system/cpu/cpu4/online 0
     write /sys/devices/system/cpu/cpu5/online 0
 
-    # Re-enable thermal
-    write /sys/module/msm_thermal/core_control/enabled 1
-
 on post-fs
     # Disable sched autogroup
     write /proc/sys/kernel/sched_autogroup_enabled 0
@@ -73,18 +67,15 @@ on enable-low-power
     # Disable sched boost
     write /proc/sys/kernel/sched_boost 0
 
-    # Disable thermal to update governor settings
-    write /sys/module/msm_thermal/core_control/enabled 0
-
     # Bring CPU0 core online
     write /sys/devices/system/cpu/cpu0/online 1
 
     # Configure governor settings for little cluster
     write /sys/devices/system/cpu/cpu0/cpufreq/scaling_governor "schedutil"
     write /sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq 691200
-    write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/up_rate_limit_us 0
-    write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/down_rate_limit_us 0
-    write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/hispeed_freq 1017600
+    write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/up_rate_limit_us 500
+    write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/down_rate_limit_us 40000
+    write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/hispeed_freq 1305600
     write /sys/devices/system/cpu/cpu0/cpufreq/schedutil/hispeed_load 80
 
     # Bring CPU4 core online
@@ -93,8 +84,8 @@ on enable-low-power
     # Configure governor settings for big cluster
     write /sys/devices/system/cpu/cpu4/cpufreq/scaling_governor "schedutil"
     write /sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq 883200
-    write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/up_rate_limit_us 0
-    write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/down_rate_limit_us 0
+    write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/up_rate_limit_us 500
+    write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/down_rate_limit_us 40000
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_freq 1382400
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_load 85
 
@@ -130,9 +121,6 @@ on enable-low-power
     write /sys/devices/system/cpu/cpu4/core_ctl/offline_delay_ms 100
     write /sys/devices/system/cpu/cpu4/core_ctl/is_big_cluster 1
 
-    # Re-enable thermal
-    write /sys/module/msm_thermal/core_control/enabled 1
-
     # Enable timer migration to little cluster
     write /proc/sys/kernel/power_aware_timer_migration 1
 
@@ -147,8 +135,6 @@ on enable-low-power
 
     # Set allocstall_threshold to 0
     write /sys/module/vmpressure/parameters/allocstall_threshold 0
-
-    write /proc/sys/vm/watermark_scale_factor 1
 
     # Set perfd properties
     setprop vendor.post_boot.parsed 1
