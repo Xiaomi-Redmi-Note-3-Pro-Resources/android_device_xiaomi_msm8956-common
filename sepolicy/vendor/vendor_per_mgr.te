@@ -1,0 +1,2 @@
+# pm-service asks for CAP_NET_RAW once at start; the upstream policy does not grant it and works.
+dontaudit vendor_per_mgr self:capability net_raw;

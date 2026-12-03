@@ -1,1 +1,2 @@
 qmux_socket(hal_gnss_qti)
+get_prop(hal_gnss_qti, xtra_control_prop)
