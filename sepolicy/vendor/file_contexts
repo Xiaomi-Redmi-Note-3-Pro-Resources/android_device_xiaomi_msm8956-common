@@ -13,5 +13,8 @@
 /persist                       u:object_r:rootfs:s0
 /tombstones                    u:object_r:rootfs:s0
 
+# /data
+/data/fpc(/.*)?               u:object_r:fpc_data_file:s0
+
 # /mnt/vendor/persist
 /mnt/vendor/persist/wlan(/.*)?            u:object_r:persist_wlan_file:s0
