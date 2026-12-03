@@ -7,3 +7,7 @@ on post-fs
     chmod 0664 /sys/devices/virtual/graphics/fb0/idle_time
     chown system graphics /sys/devices/virtual/graphics/fb0/idle_time
     write /sys/devices/virtual/graphics/fb0/idle_time 100
+
+    # double tap to wake: registered by the touch driver (FocalTech now, Atmel when it gets gestures)
+    chown system system /sys/class/gesture/gesture_ts/enable
+    chmod 0660 /sys/class/gesture/gesture_ts/enable
