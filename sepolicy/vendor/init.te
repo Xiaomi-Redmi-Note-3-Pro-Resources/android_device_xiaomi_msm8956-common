@@ -1,0 +1,2 @@
+# init hands the LED brightness nodes to the lights HAL
+allow init sysfs_leds:file setattr;
