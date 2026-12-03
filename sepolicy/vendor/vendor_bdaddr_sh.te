@@ -1,0 +1,15 @@
+# init.qcom.bdaddr.sh: writes the factory Bluetooth address from persist to /data/vendor/etc/bluetooth_bdaddr
+type vendor_bdaddr_sh, domain;
+type vendor_bdaddr_sh_exec, exec_type, vendor_file_type, file_type;
+init_daemon_domain(vendor_bdaddr_sh)
+
+# runs as user bluetooth, which owns the NV item and the result, so it needs no capability
+allow vendor_bdaddr_sh { vendor_shell_exec vendor_toolbox_exec }:file rx_file_perms;
+
+# the NV item
+allow vendor_bdaddr_sh mnt_vendor_file:dir search;
+allow vendor_bdaddr_sh mnt_vendor_file:file r_file_perms;
+
+# the result
+allow vendor_bdaddr_sh vendor_data_file:dir { search getattr write add_name };
+allow vendor_bdaddr_sh vendor_data_file:file { create getattr open read setattr write };

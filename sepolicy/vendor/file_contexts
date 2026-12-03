@@ -18,3 +18,6 @@
 
 # /mnt/vendor/persist
 /mnt/vendor/persist/wlan(/.*)?            u:object_r:persist_wlan_file:s0
+
+# /vendor/bin scripts that run in their own domain
+/(vendor|system/vendor)/bin/init\.qcom\.bdaddr\.sh      u:object_r:vendor_bdaddr_sh_exec:s0

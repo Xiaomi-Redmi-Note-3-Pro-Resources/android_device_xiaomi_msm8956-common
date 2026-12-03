@@ -145,7 +145,7 @@ on post-fs-data
     mkdir /data/vendor/ramdump/bluetooth 0770 bluetooth bluetooth
 
     # Bluetooth address, read by the HAL from ro.bt.bdaddr_path
-    mkdir /data/vendor/etc 0755 root root
+    mkdir /data/vendor/etc 0755 bluetooth bluetooth
     start vendor.bdaddr
 
     # Create the directories used by the Wireless subsystem
@@ -437,8 +437,8 @@ on property:init.svc.vendor.wlan-module=stopped
     chown wifi wifi /sys/module/wlan/parameters/fwpath
 
 service vendor.bdaddr /vendor/bin/init.qcom.bdaddr.sh
-    user root
-    seclabel u:r:vendor_shell:s0
+    user bluetooth
+    group bluetooth
     oneshot
     disabled
 

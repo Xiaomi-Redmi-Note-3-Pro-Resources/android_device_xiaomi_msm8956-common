@@ -1,0 +1,3 @@
+# the Bluetooth address file written by init.qcom.bdaddr.sh
+allow hal_bluetooth_default vendor_data_file:dir search;
+allow hal_bluetooth_default vendor_data_file:file r_file_perms;
