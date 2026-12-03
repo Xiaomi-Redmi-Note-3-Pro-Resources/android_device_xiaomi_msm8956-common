@@ -109,6 +109,9 @@ DEVICE_MANIFEST_FILE := $(PLATFORM_PATH)/manifest.xml
 DEVICE_MANIFEST_FILE += $(PLATFORM_PATH)/manifest-lineage.xml
 DEVICE_MATRIX_FILE := $(PLATFORM_PATH)/compatibility_matrix.xml
 
+# Init
+TARGET_INIT_VENDOR_LIB := //$(PLATFORM_PATH):libinit_msm8956
+
 # Keymaster
 TARGET_PROVIDES_KEYMASTER := true
 
