@@ -1,0 +1,2 @@
+# fingerprint HAL: which sensor it found
+vendor_internal_prop(vendor_fp_prop)
