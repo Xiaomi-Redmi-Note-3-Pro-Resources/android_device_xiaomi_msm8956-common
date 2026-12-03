@@ -1,0 +1,5 @@
+# vendor.wlan.driver.config starts the Wi-Fi module setup in init.qcom.rc
+set_prop(wcnss_service, vendor_wlan_driver_prop)
+
+# persist.sys.dynamic.nv is a core property that is not set on this phone; the read is optional.
+dontaudit wcnss_service system_prop:file { getattr open read };

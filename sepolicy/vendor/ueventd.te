@@ -2,3 +2,9 @@ allow ueventd debugfs:dir { r_dir_perms relabelfrom };
 allow ueventd debugfs:file getattr;
 allow ueventd debugfs_wakeup_sources:file getattr;
 allow ueventd qti_debugfs:dir { relabelfrom relabelto };
+
+# /vendor/firmware/wlan/prima/WCNSS_qcom_cfg.ini is a symlink into /data/vendor/wifi, so answering the driver's
+# firmware request makes ueventd (a core domain) read vendor data. The exemption lifts only the neverallow.
+typeattribute ueventd data_between_core_and_vendor_violators;
+allow ueventd wifi_vendor_data_file:dir search;
+allow ueventd wifi_vendor_data_file:file r_file_perms;
