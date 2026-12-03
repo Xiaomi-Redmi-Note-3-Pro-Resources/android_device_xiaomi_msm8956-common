@@ -45,7 +45,7 @@ namespace implementation {
 	std::vector<std::string> cpu_sensors_8956 =
 	{
 		"apc1-cpu0-usr",
-		"apc1-cpu1-usr",
+		"apc1-cpu3-usr",
 		"cpuss0-usr",
 		"cpuss0-usr",
 		"cpuss0-usr",
@@ -76,9 +76,9 @@ namespace implementation {
 			TemperatureType::SKIN,
 			{ "xo-therm-adc" },
 			"skin",
-			40000,
+			55000,
 			95000,
-			40000,
+			55000,
 			true,
 		},
 		{
