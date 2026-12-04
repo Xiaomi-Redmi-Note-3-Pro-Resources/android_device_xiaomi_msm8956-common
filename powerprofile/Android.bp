@@ -1,0 +1,13 @@
+//
+// Copyright (C) 2026 The LineageOS Project
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_app {
+    name: "Msm8956PowerProfile",
+    srcs: ["src/**/*.java"],
+    certificate: "platform",
+    system_ext_specific: true,
+    platform_apis: true,
+}
