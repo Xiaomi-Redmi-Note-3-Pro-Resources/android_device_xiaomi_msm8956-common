@@ -1,3 +1,6 @@
 # fingerprint HAL: which sensor it found
 vendor_internal_prop(vendor_fp_prop)
 vendor_internal_prop(vendor_wlan_driver_prop)
+
+# the Power HAL reports Battery Saver to init
+vendor_internal_prop(vendor_low_power_prop)

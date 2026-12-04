@@ -8,3 +8,7 @@ allow vendor_init {
 }:dir { create search getattr open read setattr ioctl write add_name remove_name rmdir relabelfrom };
 
 allow vendor_init proc_watermark_scale_factor:file write;
+
+# vendor.prop gives Battery Saver's property its default; refused, the property stays empty and
+# no power profile is applied after boot
+set_prop(vendor_init, vendor_low_power_prop)

@@ -141,6 +141,9 @@ ro.vendor.use_data_netmgrd=true
 # Perf
 ro.vendor.extension_library=libqti-perfd-client.so
 
+# Power profiles
+vendor.power.low_power=0
+
 # Radio
 persist.vendor.radio.add_power_save=1
 persist.vendor.radio.apm_sim_not_pwdn=1
