@@ -1,3 +1,6 @@
 # double tap to wake: the Power HAL writes the touch driver's gesture switch
 allow hal_power_default sysfs_gesture:dir search;
 allow hal_power_default sysfs_gesture:file rw_file_perms;
+
+# Battery Saver forces the battery profile
+set_prop(hal_power_default, vendor_low_power_prop)
