@@ -232,6 +232,7 @@ PRODUCT_PACKAGES += \
 
 # Power
 PRODUCT_PACKAGES += \
+    Msm8956PowerProfile \
     android.hardware.power-service-msm8956 \
     vendor.qti.hardware.perf@2.2.vendor
 
