@@ -1,0 +1,3 @@
+# capacitive keys: the touch HAL switches them off for the on-screen navigation bar
+allow hal_lineage_touch_default proc_touchpanel:dir search;
+allow hal_lineage_touch_default sysfs_touch_keys:file rw_file_perms;

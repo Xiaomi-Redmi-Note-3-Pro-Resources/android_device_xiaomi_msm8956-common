@@ -7,6 +7,9 @@ type fpc_data_file, file_type, data_file_type;
 # debugfs
 type debugfs_rmt_storage, debugfs_type, fs_type;
 
+# /proc
+type proc_touchpanel, fs_type, proc_type;
+
 # /persist
 type persist_wlan_file, file_type;
 
@@ -14,3 +17,4 @@ type persist_wlan_file, file_type;
 type sysfs_fpc, fs_type, sysfs_type;
 type sysfs_gesture, fs_type, sysfs_type;
 type sysfs_mmc, sysfs_type, fs_type;
+type sysfs_touch_keys, fs_type, sysfs_type;
