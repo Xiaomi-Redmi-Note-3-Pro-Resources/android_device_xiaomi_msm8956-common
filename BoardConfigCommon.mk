@@ -49,6 +49,10 @@ TARGET_KERNEL_VERSION := 4.19
 # Kernel configurations
 BOARD_KERNEL_IMAGE_NAME := Image.gz-dtb
 BOARD_KERNEL_CMDLINE := androidboot.hardware=qcom printk.devkmsg=on msm_rtb.filter=0x237 ehci-hcd.park=3 androidboot.bootdevice=7824900.sdhci androidboot.boot_devices=soc/7824900.sdhci cgroup.memory=nokmem lpm_levels.sleep_disabled=1 loop.max_part=7 androidboot.usbconfigfs=true androidboot.init_fatal_reboot_target=recovery androidboot.selinux=permissive
+# Bring-up only: a panic or watchdog reset lands in recovery with the log in pstore
+BOARD_KERNEL_CMDLINE += msm_poweroff.panic_to_recovery=1 msm_poweroff.download_mode=0
+# Bring-up only: init.qcom.rc lowers the console level, which would cut init's messages out of that log
+BOARD_KERNEL_CMDLINE += ignore_loglevel
 BOARD_KERNEL_BASE := 0x80000000
 BOARD_KERNEL_PAGESIZE := 2048
 BOARD_KERNEL_TAGS_OFFSET := 0x00000100
