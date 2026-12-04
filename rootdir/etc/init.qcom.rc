@@ -284,6 +284,9 @@ on early-boot
     chmod 0664 /mnt/vendor/persist/sensors/sensors_settings
 
 on boot
+    # Capacitive keys: the touch HAL switches them off for the on-screen navigation bar
+    chown system system /sys/devices/platform/soc/78b8000.i2c/i2c-4/4-0038/keypad_mode
+
     # Access permission for Bluetooth
     chown bluetooth bluetooth /proc/bluetooth/sleep/lpm
     chown bluetooth bluetooth /proc/bluetooth/sleep/btwrite
