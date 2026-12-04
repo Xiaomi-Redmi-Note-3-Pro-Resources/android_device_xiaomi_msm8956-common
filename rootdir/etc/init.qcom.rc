@@ -39,6 +39,8 @@ on init
     # QSEE rpmb listener need symlink for bootdevice
     wait /dev/block/platform/soc/${ro.boot.bootdevice}
     symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
+    # 4.19 has the RPMB partition as a char device, librpmb opens the 4.9 path
+    symlink /dev/mmcblk0rpmb /dev/block/mmcblk0rpmb
 
     # start qseecomd early as we mount system/ vendor/ early
     # vold needs keymaster that needs qseecomd
