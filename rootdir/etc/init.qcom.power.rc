@@ -52,17 +52,12 @@ on property:init.svc.vendor.charger=running
     write /sys/devices/system/cpu/cpu4/online 0
     write /sys/devices/system/cpu/cpu5/online 0
 
-on post-fs
-    # Disable sched autogroup
-    write /proc/sys/kernel/sched_autogroup_enabled 0
-
 on enable-low-power
     # HMP scheduler (big.Little cluster related) settings
     write /proc/sys/kernel/sched_upmigrate 95
     write /proc/sys/kernel/sched_downmigrate 85
 
     write /proc/sys/kernel/sched_window_stats_policy 2
-    write /proc/sys/kernel/sched_ravg_hist_size 5
 
     # Disable sched boost
     write /proc/sys/kernel/sched_boost 0
@@ -109,32 +104,16 @@ on enable-low-power
     # Turn on low power modes
     write /sys/module/lpm_levels/parameters/sleep_disabled 0
 
-    # Disable L2 GDHS on 8976
-    write /sys/module/lpm_levels/system/a53/a53-l2-gdhs/idle_enabled N
-    write /sys/module/lpm_levels/system/a72/a72-l2-gdhs/idle_enabled N
-
     # Enable core control
     write /sys/devices/system/cpu/cpu4/core_ctl/min_cpus 2
     write /sys/devices/system/cpu/cpu4/core_ctl/max_cpus 4
     write /sys/devices/system/cpu/cpu4/core_ctl/busy_up_thres 68
     write /sys/devices/system/cpu/cpu4/core_ctl/busy_down_thres 40
     write /sys/devices/system/cpu/cpu4/core_ctl/offline_delay_ms 100
-    write /sys/devices/system/cpu/cpu4/core_ctl/is_big_cluster 1
-
-    # Enable timer migration to little cluster
-    write /proc/sys/kernel/power_aware_timer_migration 1
-
-    # Enable sched colocation and colocation inheritance
-    write /proc/sys/kernel/sched_grp_upmigrate 130
-    write /proc/sys/kernel/sched_grp_downmigrate 110
-    write /proc/sys/kernel/sched_enable_thread_grouping 1
 
     # Set cpu_boost parameters
-    write /sys/module/cpu_boost/parameters/input_boost_freq "0:1305600"
-    write /sys/module/cpu_boost/parameters/input_boost_ms "40"
-
-    # Set allocstall_threshold to 0
-    write /sys/module/vmpressure/parameters/allocstall_threshold 0
+    write /sys/devices/system/cpu/cpu_boost/input_boost_freq "0:1305600"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_ms "40"
 
     # Set perfd properties
     setprop vendor.post_boot.parsed 1
@@ -160,8 +139,8 @@ on power-profile-battery
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/up_rate_limit_us 2000
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/down_rate_limit_us 20000
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_freq 1382400
-    write /sys/module/cpu_boost/parameters/input_boost_freq "0:1017600"
-    write /sys/module/cpu_boost/parameters/input_boost_ms "40"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_freq "0:1017600"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_ms "40"
     write /dev/stune/top-app/schedtune.boost 0
 
 on power-profile-balanced
@@ -178,8 +157,8 @@ on power-profile-balanced
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/up_rate_limit_us 500
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/down_rate_limit_us 40000
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_freq 1382400
-    write /sys/module/cpu_boost/parameters/input_boost_freq "0:1305600"
-    write /sys/module/cpu_boost/parameters/input_boost_ms "40"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_freq "0:1305600"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_ms "40"
     write /dev/stune/top-app/schedtune.boost 10
 
 on power-profile-performance
@@ -196,8 +175,8 @@ on power-profile-performance
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/up_rate_limit_us 0
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/down_rate_limit_us 60000
     write /sys/devices/system/cpu/cpu4/cpufreq/schedutil/hispeed_freq 1612800
-    write /sys/module/cpu_boost/parameters/input_boost_freq "0:1401600"
-    write /sys/module/cpu_boost/parameters/input_boost_ms "120"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_freq "0:1401600"
+    write /sys/devices/system/cpu/cpu_boost/input_boost_ms "120"
     write /dev/stune/top-app/schedtune.boost 20
 
 on property:vendor.post_boot.parsed=1 && property:vendor.power.low_power=1
