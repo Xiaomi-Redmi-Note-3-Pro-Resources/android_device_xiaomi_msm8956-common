@@ -3,3 +3,6 @@ allow mm-qcamerad vendor_camera_data_file:file create_file_perms;
 
 # the "name" of the camera's video node on msm8956 is labelled with the JPEG engine
 allow mm-qcamerad sysfs_jpeg:file r_file_perms;
+
+# QMI goes over QRTR sockets on 4.19
+allow mm-qcamerad self:qipcrtr_socket create_socket_perms_no_ioctl;

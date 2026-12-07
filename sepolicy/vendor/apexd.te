@@ -1,0 +1,2 @@
+# apexd looks at every node under /dev while it sets up its loop devices
+allow apexd rpmb_device:chr_file getattr;

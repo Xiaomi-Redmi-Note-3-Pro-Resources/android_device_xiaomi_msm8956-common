@@ -19,4 +19,11 @@ genfscon sysfs /devices/platform/soc/78b6000.i2c/i2c-2/2-001d/power_supply/paral
 
 # subsystem names; the upstream list numbers pronto and mss for another SoC
 genfscon sysfs /devices/platform/soc/a21b000.qcom,pronto/subsys2/name u:object_r:sysfs_ssr:s0
-genfscon sysfs /devices/platform/soc/4080000.qcom,mss/subsys3/name u:object_r:sysfs_ssr:s0
+genfscon sysfs /devices/platform/soc/1de0000.qcom,venus/subsys3/name u:object_r:sysfs_ssr:s0
+
+# wakeup sources outside the paths the upstream policy knows
+genfscon sysfs /devices/platform/fpc_fpc1020/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/78b8000.i2c/i2c-4/4-0038/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/c140000.slim/tasha-slim-pgd/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/soc:qcom,smp2p_sleepstate/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/200f000.qcom,spmi/spmi-0/spmi0-02/200f000.qcom,spmi:qcom,pmi8950@2:qcom,power-on@800/wakeup u:object_r:sysfs_wakeup:s0
