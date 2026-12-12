@@ -47,6 +47,10 @@ function blob_fixup() {
             # DSP read the FastRPC remote heap through the audio-ion SMMU context and panics
             sed -i '/^service vendor.adsprpcd_audiopd /,$d' "${2}"
             ;;
+        vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc)
+            # Stock starts it from its own init.qcom.rc; let it start with its class instead
+            sed -i '/^ *disabled$/d' "${2}"
+            ;;
         vendor/lib/libFaceGrade.so|\
         vendor/lib/libarcsoft_beauty_shot.so)
             "${PATCHELF}" --remove-needed "libandroid.so" "${2}"
