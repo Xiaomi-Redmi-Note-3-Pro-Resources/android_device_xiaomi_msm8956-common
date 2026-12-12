@@ -47,6 +47,12 @@ function blob_fixup() {
             # DSP read the FastRPC remote heap through the audio-ion SMMU context and panics
             sed -i '/^service vendor.adsprpcd_audiopd /,$d' "${2}"
             ;;
+        vendor/bin/xtra-daemon)
+            # va_aosp.support=1 makes it download XTRA through the QTI cloud HAL (qccsyshal),
+            # which we don't ship, so nothing is ever downloaded. Always use its own client:
+            # "cset w8, ne" -> "mov w8, wzr" after isRunningWithVendorEnhancedFramework()
+            "${SIGSCAN}" -p "1F 00 00 71 E8 07 9F 1A 19 00 00 14" -P "1F 00 00 71 E8 03 1F 2A 19 00 00 14" -f "${2}"
+            ;;
         vendor/etc/init/android.hardware.gnss@2.1-service-qti.rc)
             # Stock starts it from its own init.qcom.rc; let it start with its class instead
             sed -i '/^ *disabled$/d' "${2}"
