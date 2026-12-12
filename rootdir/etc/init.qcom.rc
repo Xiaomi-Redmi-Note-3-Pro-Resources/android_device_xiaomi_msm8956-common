@@ -396,6 +396,10 @@ service vendor.msm_irqbalance /vendor/bin/msm_irqbalance -f /vendor/etc/msm_irqb
     user root
     group root
 
+# liblbs_core and qcrild wait forever for its service locator
+service vendor.pd_mapper /vendor/bin/pd-mapper
+    class core
+
 service vendor.per_mgr /vendor/bin/pm-service
     class core
     user system

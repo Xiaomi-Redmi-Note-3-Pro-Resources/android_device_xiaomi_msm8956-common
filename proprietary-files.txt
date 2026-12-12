@@ -351,6 +351,9 @@ vendor/bin/pm-proxy
 vendor/bin/pm-service
 vendor/lib64/libperipheral_client.so
 
+# Protection domain mapper
+vendor/bin/pd-mapper
+
 # QMI
 vendor/bin/irsc_util
 vendor/etc/sec_config
