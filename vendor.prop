@@ -142,8 +142,10 @@ persist.vendor.data.iwlan.enable=true
 persist.vendor.data.mode=concurrent
 ro.vendor.use_data_netmgrd=true
 
-# Perf
-ro.vendor.extension_library=libqti-perfd-client.so
+# Power HAL: the touch boost lasts as long as the QTI HAL's did
+vendor.powerhal.interaction.min=1000
+vendor.powerhal.interaction.max=5000
+vendor.powerhal.interaction.offset=0
 
 # Power profiles
 vendor.power.low_power=0
