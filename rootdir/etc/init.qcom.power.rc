@@ -29,6 +29,11 @@ on boot
     # Enable sched boost
     write /proc/sys/kernel/sched_boost 1
 
+    # Display idle detection, which ends the Power HAL's touch boost early
+    chmod 0664 /sys/devices/virtual/graphics/fb0/idle_time
+    chown system graphics /sys/devices/virtual/graphics/fb0/idle_time
+    write /sys/devices/virtual/graphics/fb0/idle_time 100
+
 on property:init.svc.vendor.charger=running
     # Bring up all cores online
     write /sys/devices/system/cpu/cpu1/online 1
@@ -115,7 +120,9 @@ on enable-low-power
     write /sys/devices/system/cpu/cpu_boost/input_boost_freq "0:1305600"
     write /sys/devices/system/cpu/cpu_boost/input_boost_ms "40"
 
-    # Set perfd properties
+    # The Power HAL may start applying hints
+    setprop vendor.powerhal.init 1
+
     setprop vendor.post_boot.parsed 1
 
 on property:dev.bootcomplete=1
