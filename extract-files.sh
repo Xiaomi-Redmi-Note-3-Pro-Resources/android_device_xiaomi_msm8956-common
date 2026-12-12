@@ -41,6 +41,11 @@ function blob_fixup() {
             "${SIGSCAN}" -p "DA F8 04 20 2B 68 A3 49 03 F2 CC 70 11 44 52 46 CA F8 04 10" -P "DA F8 00 20 2B 68 A3 49 03 F2 CC 70 51 1C 52 46 CA F8 00 10" -f "${2}"
             "${SIGSCAN}" -p "78 44 79 44 E5 F7 AA EE" -P "78 44 79 44 00 20 00 BF" -f "${2}"
             ;;
+        vendor/etc/init/vendor.qti.adsprpc-service.rc)
+            # kenzo's ADSP firmware has no audio protection domain: starting it makes the
+            # DSP read the FastRPC remote heap through the audio-ion SMMU context and panics
+            sed -i '/^service vendor.adsprpcd_audiopd /,$d' "${2}"
+            ;;
         vendor/lib/libFaceGrade.so|\
         vendor/lib/libarcsoft_beauty_shot.so)
             "${PATCHELF}" --remove-needed "libandroid.so" "${2}"
