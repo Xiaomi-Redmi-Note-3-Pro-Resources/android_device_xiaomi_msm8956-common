@@ -14,3 +14,6 @@ allow vendor_init proc_watermark_scale_factor:file write;
 set_prop(vendor_init, vendor_low_power_prop)
 
 set_prop(vendor_init, vendor_power_prop)
+
+# init.qcom.power.rc sets the scheduler boost
+allow vendor_init proc_sysctl_schedboost:file w_file_perms;

@@ -16,3 +16,8 @@ allow hal_power_default proc_sysctl_schedboost:file rw_file_perms;
 
 # To get/set powerhal state property
 set_prop(hal_power_default, vendor_power_prop)
+
+# powerhint.json also writes the msm_performance minimum frequencies and the GPU power level
+allow hal_power_default sysfs_msm_perf:dir search;
+allow hal_power_default sysfs_msm_perf:file rw_file_perms;
+allow hal_power_default sysfs_kgsl:dir search;
