@@ -125,6 +125,14 @@ vendor/lib64/libsdm-diag.so
 -vendor/lib64/libsdm-disp-vndapis.so
 vendor/lib64/libtinyxml2_1.so
 
+# Display (SDM extension) - from Cat S62 Pro
+vendor/lib/libsdmextension.so|499d9b9be4fb53b2410f65976ea94f2c154b9f11
+vendor/lib64/libsdmextension.so|2d7469450bfaadb304a8080e384f72601442d078
+
+# Display (SDM scalar) - from FP3
+vendor/lib/libscalar.so|c78e4b32170501fd85daa8804aaa54afbcb40dd2
+vendor/lib64/libscalar.so|fb38a16b3c082a8cb861905c32dff71187dca2b7
+
 # DPM
 system_ext/bin/dpmd
 system_ext/etc/dpm/dpm.conf
