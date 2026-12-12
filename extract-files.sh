@@ -27,27 +27,30 @@ function blob_fixup() {
             "${PATCHELF}" --add-needed "libgui_shim.so" "${2}"
             ;;
         vendor/lib/libmmcamera2_stats_modules.so)
-            # kenzo camera: the data directory as below, and no system sensor or surface libraries, which
-            # vendor code cannot load; the sensor bridge has the same functions and libgui's are unused
             sed -i 's|/data/misc/camera|/data/vendor/qcam|g' "${2}"
-            "${PATCHELF}" --replace-needed "libandroid.so" "libsensorndkbridge.so" "${2}"
-            "${PATCHELF}" --remove-needed "libgui.so" "${2}"
+            "${PATCHELF_0_17_2}" --replace-needed "libandroid.so" "libsensorndkbridge.so" "${2}"
+            "${PATCHELF_0_17_2}" --remove-needed "libgui.so" "${2}"
+            ;;
+        vendor/lib/libmmcamera2_sensor_modules.so)
+            sed -i 's|/data/misc/camera|/data/vendor/qcam|g' "${2}"
+            "${SIGSCAN}" -p "0F 9A AF 48 21 46 10 44 5A 46 0F 90" -P "0E 9A AF 48 21 46 50 1C 5A 46 0E 90" -f "${2}"
+            "${SIGSCAN}" -p "05 9B 07 F2 CC 70 21 46 42 46 1E 44 05 96" -P "04 9B 07 F2 CC 70 21 46 42 46 5E 1C 04 96" -f "${2}"
+            "${SIGSCAN}" -p "0F 9A A2 48 41 46 10 44 4A 46 0F 90" -P "0E 9A A2 48 41 46 50 1C 4A 46 0E 90" -f "${2}"
+            "${SIGSCAN}" -p "D9 F8 04 20 B4 49 04 F2 CC 70 11 44 4A 46 C9 F8 04 10" -P "D9 F8 00 20 B4 49 04 F2 CC 70 51 1C 4A 46 C9 F8 00 10" -f "${2}"
+            "${SIGSCAN}" -p "D9 F8 04 20 9D 49 04 F2 CC 70 11 44 4A 46 C9 F8 04 10" -P "D9 F8 00 20 9D 49 04 F2 CC 70 51 1C 4A 46 C9 F8 00 10" -f "${2}"
+            "${SIGSCAN}" -p "DA F8 04 20 2B 68 A3 49 03 F2 CC 70 11 44 52 46 CA F8 04 10" -P "DA F8 00 20 2B 68 A3 49 03 F2 CC 70 51 1C 52 46 CA F8 00 10" -f "${2}"
+            "${SIGSCAN}" -p "78 44 79 44 E5 F7 AA EE" -P "78 44 79 44 00 20 00 BF" -f "${2}"
             ;;
         vendor/lib/libFaceGrade.so|\
         vendor/lib/libarcsoft_beauty_shot.so)
-            # kenzo camera: names a system library vendor code cannot load, and uses nothing from it
             "${PATCHELF}" --remove-needed "libandroid.so" "${2}"
             ;;
         vendor/lib/libmmqjpeg_codec.so)
-            # kenzo camera: names libcrypto and uses nothing from it; unloading the two together leaves a
-            # per-thread clean-up pointing into libcrypto, which crashes the camera provider
             "${PATCHELF}" --remove-needed "libcrypto.so" "${2}"
             ;;
         vendor/bin/mm-qcamera-daemon)
-            # kenzo camera: the data directory as below; the daemon also destroys a lock twice,
-            # which this Android's C library answers by aborting
             sed -i 's|/data/misc/camera|/data/vendor/qcam|g' "${2}"
-            "${PATCHELF}" --add-needed "libc_mutexdestroy_shim.so" "${2}"
+            "${PATCHELF_0_17_2}" --add-needed "libc_mutexdestroy_shim.so" "${2}"
             ;;
         vendor/lib/libmm-qcamera.so|\
         vendor/lib/libmmcamera2_cpp_module.so|\
@@ -55,18 +58,15 @@ function blob_fixup() {
         vendor/lib/libmmcamera2_iface_modules.so|\
         vendor/lib/libmmcamera2_imglib_modules.so|\
         vendor/lib/libmmcamera2_mct.so|\
-        vendor/lib/libmmcamera2_sensor_modules.so|\
         vendor/lib/libmmcamera_imglib.so|\
         vendor/lib/libmmcamera_pdaf.so|\
         vendor/lib/libmmcamera_pdafcamif.so|\
         vendor/lib/libmmcamera_tintless_algo.so|\
         vendor/lib/libmmcamera_tintless_bg_pca_algo.so|\
         vendor/lib/libmmcamera_tuning.so)
-            # kenzo camera: vendor code may not use /data/misc/camera; same length as the new path
             sed -i 's|/data/misc/camera|/data/vendor/qcam|g' "${2}"
             ;;
         vendor/lib64/lib_fpc_tac_shared.so)
-            # the 4.9 kernel has no /sys/devices/soc.0; same length, padding kept
             sed -i 's|/sys/devices/soc\.0\x00\x00\x00\x00|/sys/devices/platform\x00|g' "${2}"
             ;;
     esac
