@@ -26,18 +26,18 @@ vendor/lib/rfsa/adsp/libfastcvadsp_skel.so
 vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so
 vendor/lib/rfsa/adsp/libscveT2T_skel.so
 
-# Audio - from FP3
-vendor/lib/libacdb-fts.so|458980ecf3ba88c4e6d4862af727ac8b52a8c943
-vendor/lib/libacdbloader.so|8e5758fbaa7a1c717d7ff15851972951697a0ee2
-vendor/lib/libacdbrtac.so|2bfe2d2c49833b37dee10d2776d97bb368d5a1a5
-vendor/lib/libadiertac.so|53b70da188c6aee0333a1f4d368f7ac8ffba3fae
-vendor/lib/libadm.so|0c12ba8a37d5c01f49d58c36b9fb84354ae568a9
-vendor/lib/libaudcal.so|ea9f62700c66d8dbaf4575e567fa67046ee66a49
-vendor/lib64/libacdb-fts.so|05760bb66071dbe10c10f105901710c18e4b20ce
-vendor/lib64/libacdbloader.so|cf69f69f856ea26adfcee9b4a60d6c72bb9e4b2b
-vendor/lib64/libacdbrtac.so|7e3c1165cc2290446eb5fe198011e652f7ac6d29
-vendor/lib64/libadiertac.so|bf301460c27cb2f78bfb7f0821c1c103da321ff8
-vendor/lib64/libaudcal.so|82e7f821044492fa42dcad1e1ace91561cc8e463
+# Audio
+vendor/lib/libacdb-fts.so
+vendor/lib/libacdbloader.so
+vendor/lib/libacdbrtac.so
+vendor/lib/libadiertac.so
+vendor/lib/libadm.so
+vendor/lib/libaudcal.so
+vendor/lib64/libacdb-fts.so
+vendor/lib64/libacdbloader.so
+vendor/lib64/libacdbrtac.so
+vendor/lib64/libadiertac.so
+vendor/lib64/libaudcal.so
 
 # Bluetooth - from FP3
 vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti|73d7132773572d87bdac6b5e454573e79d35316c
