@@ -1,0 +1,117 @@
+{
+  "Nodes": [
+    {
+      "Name": "CPUMinFreq",
+      "Path": "/sys/module/msm_performance/parameters/cpu_min_freq",
+      "Values": [
+        "0:1017600 1:1017600 2:1017600 3:1017600 4:1804800 5:1804800",
+        "0:1017600 1:1017600 2:1017600 3:1017600 4:1190400 5:1190400",
+        "0:0 1:0 2:0 3:0 4:0 5:0"
+      ],
+      "DefaultIndex": 2,
+      "ResetOnInit": false
+    },
+    {
+      "Name": "SchedBoost",
+      "Path": "/proc/sys/kernel/sched_boost",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": false
+    },
+    {
+      "Name": "CPUDMALatency",
+      "Path": "/dev/cpu_dma_latency",
+      "Values": [
+        "1",
+        "7FFFFFFF"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": false,
+      "HoldFd": true
+    },
+    {
+      "Name": "GPUMinPowerLevel",
+      "Path": "/sys/class/kgsl/kgsl-3d0/min_pwrlevel",
+      "Values": [
+        "1",
+        "5"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": false
+    },
+    {
+      "Name": "LowPower",
+      "Path": "vendor.power.low_power",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true,
+      "Type": "Property"
+    },
+    {
+      "Name": "TapToWake",
+      "Path": "/sys/class/gesture/gesture_ts/enable",
+      "Values": [
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 1,
+      "ResetOnInit": true
+    }
+  ],
+  "Actions": [
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "CPUMinFreq",
+      "Duration": 0,
+      "Value": "0:1017600 1:1017600 2:1017600 3:1017600 4:1190400 5:1190400"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "SchedBoost",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "CPUMinFreq",
+      "Duration": 5000,
+      "Value": "0:1017600 1:1017600 2:1017600 3:1017600 4:1804800 5:1804800"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "SchedBoost",
+      "Duration": 5000,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "CPUDMALatency",
+      "Duration": 5000,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "GPUMinPowerLevel",
+      "Duration": 5000,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "LOW_POWER",
+      "Node": "LowPower",
+      "Duration": 0,
+      "Value": "1"
+    },
+    {
+      "PowerHint": "DOUBLE_TAP_TO_WAKE",
+      "Node": "TapToWake",
+      "Duration": 0,
+      "Value": "1"
+    }
+  ]
+}
