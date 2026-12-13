@@ -22,3 +22,6 @@
 
 # /mnt/vendor/persist
 /mnt/vendor/persist/wlan(/.*)?            u:object_r:persist_wlan_file:s0
+
+# qcrild's own sockets, in the directory qcrild.rc creates
+/dev/socket/qcrild(/.*)?      u:object_r:vendor_rild_socket:s0

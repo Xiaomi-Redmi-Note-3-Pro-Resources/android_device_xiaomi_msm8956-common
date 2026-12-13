@@ -17,3 +17,7 @@ set_prop(vendor_init, vendor_power_prop)
 
 # init.qcom.power.rc sets the scheduler boost
 allow vendor_init proc_sysctl_schedboost:file w_file_perms;
+
+# init.qcom.power.rc starts the "compute" devfreq governor, and the kernel creates its CPU wide
+# perf events in the name of whoever writes it
+allow vendor_init self:perf_event cpu;

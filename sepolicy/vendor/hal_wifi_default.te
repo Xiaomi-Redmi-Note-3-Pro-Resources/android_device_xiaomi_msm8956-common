@@ -1,0 +1,2 @@
+# the Wi-Fi HAL raises /proc/sys/net/ipv4/tcp_limit_output_bytes while traffic is high
+allow hal_wifi_default proc_net:file w_file_perms;

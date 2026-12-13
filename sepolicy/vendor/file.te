@@ -19,3 +19,6 @@ type sysfs_fpc, fs_type, sysfs_type;
 type sysfs_gesture, fs_type, sysfs_type;
 type sysfs_mmc, sysfs_type, fs_type;
 type sysfs_touch_keys, fs_type, sysfs_type;
+
+# /dev/socket
+type vendor_rild_socket, file_type;
